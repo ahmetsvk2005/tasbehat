@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recitation Cards</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .arabic-text { font-family: 'Amiri', serif; }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col items-center p-4">
+
+    <header class="w-full max-w-md my-6 text-center">
+        <h1 class="text-2xl font-bold mb-4">📖 Recitation Companion</h1>
+        <select id="setSelect" class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-emerald-500">
+            <option value="set1">Set 1: Morning Adhkar</option>
+            <option value="set2">Set 2: Evening Adhkar</option>
+            <option value="set3">Set 3: Surah Al-Mulk</option>
+            <option value="set4">Set 4: Surah Al-Kahf (Selected)</option>
+            <option value="set5">Set 5: Post-Prayer Dhikr</option>
+        </select>
+    </header>
+
+    <section class="w-full max-w-md bg-slate-800 p-4 rounded-xl mb-6 flex justify-around border border-slate-700">
+        <label class="flex items-center space-x-2 cursor-pointer">
+            <input type="checkbox" id="toggleArabic" checked class="accent-emerald-500 w-4 h-4 text-emerald-600">
+            <span class="text-sm font-medium ml-1">Arabic</span>
+        </label>
+        <label class="flex items-center space-x-2 cursor-pointer">
+            <input type="checkbox" id="toggleTranslit" checked class="accent-emerald-500 w-4 h-4">
+            <span class="text-sm font-medium ml-1">Transliteration</span>
+        </label>
+        <label class="flex items-center space-x-2 cursor-pointer">
+            <input type="checkbox" id="toggleTranslation" checked class="accent-emerald-500 w-4 h-4">
+            <span class="text-sm font-medium ml-1">Translation</span>
+        </label>
+    </section>
+
+    <main class="w-full max-w-md bg-slate-800 border border-slate-700 rounded-2xl shadow-xl p-6 min-h-[350px] flex flex-col justify-between transition-all duration-300">
+        <div id="cardContent" class="space-y-6 my-auto">
+            </div>
+
+        <div class="flex justify-between items-center mt-8 pt-4 border-t border-slate-700">
+            <button id="prevBtn" class="bg-slate-700 hover:bg-slate-600 text-white px-4 py-2 rounded-lg transition disabled:opacity-30">← Prev</button>
+            <span id="cardProgress" class="text-sm text-slate-400 font-medium">1 / 1</span>
+            <button id="nextBtn" class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2 rounded-lg transition disabled:opacity-30">Next →</button>
+        </div>
+    </main>
+
+    <script>
+        // 1. App Data Structure
+        const recitationData = {
+            set1: [
+                { arabic: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ", transliteration: "Asbahna wa asbahal-mulku lillah", translation: "We have entered a new day and with it all sovereignty belongs to Allah." },
+                { arabic: "اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا", transliteration: "Allahumma bika asbahna wa bika amsayna", translation: "O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening." }
+            ],
+            set2: [
+                { arabic: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ", transliteration: "Amsayna wa amsal-mulku lillah", translation: "We have entered the evening and with it all sovereignty belongs to Allah." }
+            ],
+            set3: [{ arabic: "تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ", transliteration: "Tabārakal-laḏī biyadihil-mulk", translation: "Blessed is He in whose hand is dominion." }],
+            set4: [{ arabic: "الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ", transliteration: "Alḥamdu lillāhil-laḏī anzala 'alā 'abdihil-kitāb", translation: "All praise is due to Allah, who has sent down upon His Servant the Book." }],
+            set5: [{ arabic: "أَسْتَغْفِرُ اللهَ (ثَلَاثَاً)", transliteration: "Astaghfirullah (Three times)", translation: "I seek the forgiveness of Allah." }]
+        };
+
+        // 2. State Variables
+        let currentSet = "set1";
+        let currentIndex = 0;
+
+        // 3. DOM Elements
+        const setSelect = document.getElementById('setSelect');
+        const cardContent = document.getElementById('cardContent');
+        const cardProgress = document.getElementById('cardProgress');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        const toggleArabic = document.getElementById('toggleArabic');
+        const toggleTranslit = document.getElementById('toggleTranslit');
+        const toggleTranslation = document.getElementById('toggleTranslation');
+
+        // 4. Render Function
+        function renderCard() {
+            const cards = recitationData[currentSet];
+            const card = cards[currentIndex];
+
+            // Boundary checks for buttons
+            prevBtn.disabled = currentIndex === 0;
+            nextBtn.disabled = currentIndex === cards.length - 1;
+            cardProgress.innerText = `${currentIndex + 1} / ${cards.length}`;
+
+            // Build dynamic view based on toggles
+            let html = '';
+
+            if (toggleArabic.checked) {
+                html += `<p class="arabic-text text-right text-3xl leading-loose text-emerald-400 tracking-wide" dir="rtl">${card.arabic}</p>`;
+            }
+            if (toggleTranslit.checked) {
+                html += `<p class="text-slate-300 italic text-center text-base md:text-lg leading-relaxed pt-2">${card.transliteration}</p>`;
+            }
+            if (toggleTranslation.checked) {
+                html += `<p class="text-slate-400 text-center text-sm md:text-base border-t border-slate-700/50 pt-3">${card.translation}</p>`;
+            }
+
+            if(!toggleArabic.checked && !toggleTranslit.checked && !toggleTranslation.checked) {
+                html = `<p class="text-slate-500 text-center italic">Please select at least one view layer above.</p>`;
+            }
+
+            cardContent.innerHTML = html;
+        }
+
+        // 5. Event Listeners
+        setSelect.addEventListener('change', (e) => {
+            currentSet = e.target.value;
+            currentIndex = 0;
+            renderCard();
+        });
+
+        prevBtn.addEventListener('click', () => { if(currentIndex > 0) { currentIndex--; renderCard(); } });
+        nextBtn.addEventListener('click', () => { if(currentIndex < recitationData[currentSet].length - 1) { currentIndex++; renderCard(); } });
+
+        [toggleArabic, toggleTranslit, toggleTranslation].forEach(checkbox => {
+            checkbox.addEventListener('change', renderCard);
+        });
+
+        // Initial load
+        renderCard();
+
+        // 6. Register PWA Service Worker
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(reg => console.log('Service Worker registered successfully!', reg.scope))
+                    .catch(err => console.log('Service Worker registration failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>

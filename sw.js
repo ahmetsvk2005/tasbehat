@@ -1,24 +1,24 @@
-const CACHE_NAME = 'recitation-cache-v1';
+const CACHE_NAME = 'recitation-cache-v2.2'; // Incremented version because cache layout changed
 const ASSETS = [
   'index.html',
   'manifest.json',
   'icon.png',
+  'data/recitations.xml', // <-- Added to cache layout for offline security
   'https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4',
   'https://fonts.googleapis.com/css2?family=Amiri&family=Inter:wght@400;600&display=swap'
 ];
 
-// Install Event - Caching App Shell
+// Install Event
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      console.log('Caching system assets...');
       return cache.addAll(ASSETS);
     })
   );
   self.skipWaiting();
 });
 
-// Activate Event - Clean up old caches
+// Activate Event
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) => {
@@ -34,7 +34,7 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Fetch Event - Serve from Cache, Fallback to Network
+// Fetch Event
 self.addEventListener('fetch', (event) => {
   event.respondWith(
     caches.match(event.request).then((cachedResponse) => {

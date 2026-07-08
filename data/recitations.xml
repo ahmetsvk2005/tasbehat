@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recitations>
+    <set id="set1" name="Fajr Adhkar">
+        <card>
+            <notes>After the prayer finishes, open up your hands in
+prayer, and say:</notes>
+<arabic>اَللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ</arabic>
+            <transliteration>
+				Allahumma antas-salām, wa minkas-salām,
+				tabārakta yā dhal jalāli wal ikrām.
+			</transliteration>
+            <translation>
+				O God You are Peace (the Source of Peace and
+				Safety), and from You is peace, Blessed are You,
+				O the One full of majesty and generosity.
+			</translation>
+        </card>
+        <card>
+            <notes>Recite 3 times</notes>
+            <arabic></arabic>
+            <transliteration>Allahumma bika asbahna wa bika amsayna</transliteration>
+            <translation>O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening.</translation>
+        </card>
+    </set>
+
+    <set id="set2" name="Set 2: Evening Adhkar">
+        <card>
+            <notes>Recite once</notes>
+            <arabic>اَللَّهُمَّ أَجِرْنَا مِنْ شَرِّ النَّفْسِ الْأَمَّارَةِ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ شُرُورِ النُّفُوسِ الْأَمَّارَاتِ الْفِرْعَوْنِيَّةِ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ الْقَبْرِ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ يَوْمِ الْقِيَامَةِ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ جَهَنَّمَ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ قَهْرِكَ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ نَارِ قَهْرِكَ
+
+اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ الْقَبْرِ وَالنِّيرَانِ</arabic>
+            <transliteration>Amsayna wa amsal-mulku lillah</transliteration>
+            <translation>We have entered the evening and with it all sovereignty belongs to Allah.</translation>
+        </card>
+    </set>
+
+    <set id="set3" name="Set 3: Surah Al-Mulk">
+        <card>
+            <notes>Sunnah before sleeping</notes>
+            <arabic>تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ</arabic>
+            <transliteration>Tabārakal-laḏī biyadihil-mulk</transliteration>
+            <translation>Blessed is He in whose hand is dominion.</translation>
+        </card>
+    </set>
+
+    <set id="set4" name="Set 4: Surah Al-Kahf">
+        <card>
+            <notes>Protection from Fitnah</notes>
+            <arabic>الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ</arabic>
+            <transliteration>Alḥamdu lillāhil-laḏī anzala 'alā 'abdihil-kitāb</transliteration>
+            <translation>All praise is due to Allah, who has sent down upon His Servant the Book.</translation>
+        </card>
+    </set>
+
+    <set id="set5" name="Set 5: Post-Prayer Dhikr">
+        <card>
+            <notes>Recite 3 times after Fard prayer</notes>
+            <arabic>أَسْتَغْفِرُ اللهَ</arabic>
+            <transliteration>Astaghfirullah</transliteration>
+            <translation>I seek the forgiveness of Allah.</translation>
+        </card>
+    </set>
+</recitations>

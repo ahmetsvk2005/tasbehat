@@ -125,41 +125,40 @@
         }
 
         // 2. Render Card Logic
-        function renderCard() {
-            const cards = recitationData[currentSet];
-            if (!cards || cards.length === 0) return;
+		function renderCard() {
+			const cards = recitationData[currentSet];
+			if (!cards || cards.length === 0) return;
 
-            const card = cards[currentIndex];
+			const card = cards[currentIndex];
 
-            prevBtn.disabled = currentIndex === 0;
-            nextBtn.disabled = currentIndex === cards.length - 1;
-            cardProgress.innerText = `${currentIndex + 1} / ${cards.length}`;
+			prevBtn.disabled = currentIndex === 0;
+			nextBtn.disabled = currentIndex === cards.length - 1;
+			cardProgress.innerText = `${currentIndex + 1} / ${cards.length}`;
 
-            // Render Notes Badge
-            if (card.notes) {
-                cardNotes.innerHTML = `<span class="inline-block bg-emerald-500/10 text-emerald-400 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full border border-emerald-500/20">${card.notes}</span>`;
-            } else {
-                cardNotes.innerHTML = '';
-            }
+			// Render Notes Badge
+			if (card.notes) {
+				cardNotes.innerHTML = `<span class="inline-block bg-emerald-500/10 text-emerald-400 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-full border border-emerald-500/20">${card.notes}</span>`;
+			} else {
+				cardNotes.innerHTML = '';
+			}
 
-            // Render Views
-            let html = '';
-            if (toggleArabic.checked) {
-                html += `<p class="arabic-text text-right text-3xl leading-loose text-slate-100 tracking-wide" dir="rtl">${card.arabic}</p>`;
-            }
-            if (toggleTranslit.checked) {
-                html += `<p class="text-slate-300 italic text-center text-base md:text-lg leading-relaxed pt-2">${card.transliteration}</p>`;
-            }
-            if (toggleTranslation.checked) {
-                html += `<p class="text-slate-400 text-center text-sm md:text-base border-t border-slate-700/50 pt-3">${card.translation}</p>`;
-            }
-            if(!toggleArabic.checked && !toggleTranslit.checked && !toggleTranslation.checked) {
-                html = `<p class="text-slate-500 text-center italic">Please select at least one view layer above.</p>`;
-            }
+			// Render Views (Added 'whitespace-pre-wrap' to all text layers)
+			let html = '';
+			if (toggleArabic.checked) {
+				html += `<p class="arabic-text text-right text-3xl leading-loose text-slate-100 tracking-wide whitespace-pre-wrap" dir="rtl">${card.arabic}</p>`;
+			}
+			if (toggleTranslit.checked) {
+				html += `<p class="text-slate-300 italic text-center text-base md:text-lg leading-relaxed pt-2 whitespace-pre-wrap">${card.transliteration}</p>`;
+			}
+			if (toggleTranslation.checked) {
+				html += `<p class="text-slate-400 text-center text-sm md:text-base border-t border-slate-700/50 pt-3 whitespace-pre-wrap">${card.translation}</p>`;
+			}
+			if(!toggleArabic.checked && !toggleTranslit.checked && !toggleTranslation.checked) {
+				html = `<p class="text-slate-500 text-center italic">Please select at least one view layer above.</p>`;
+			}
 
-            cardContent.innerHTML = html;
-        }
-
+			cardContent.innerHTML = html;
+		}
         // 3. Handlers & Listeners
         setSelect.addEventListener('change', (e) => {
             currentSet = e.target.value;

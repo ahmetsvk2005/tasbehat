@@ -1,75 +1,4125 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <recitations>
-    <set id="set1" name="Fajr Adhkar">
+
+    <set id="fajr" name="Fajr – Dawn Prayer">
         <card>
-            <notes>After the prayer finishes, open up your hands in
-prayer, and say:</notes>
-<arabic>اَللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ</arabic>
+            <notes>At the end of the 10th time add: In offering the following prayer of seeking refuge in God, turn palms downward, and say 3, 5 or 7 times:</notes>
+            <arabic>َوِالَْيِهالَْم۪صُير
+ِالن
+ََّالّٰلُهَّمَاِجْرَنامَِن
+            </arabic>
             <transliteration>
-				Allahumma antas-salām, wa minkas-salām,
-				tabārakta yā dhal jalāli wal ikrām.
-			</transliteration>
+Wa ilayhil maṣīr And with Him is all journeys’ end.
+Allahumma ajirnā minan-nār.
+            </transliteration>
             <translation>
-				O God You are Peace (the Source of Peace and
-				Safety), and from You is peace, Blessed are You,
-				O the One full of majesty and generosity.
-			</translation>
+O God protect us from the fire.
+            </translation>
         </card>
         <card>
-            <notes>Recite 3 times</notes>
-            <arabic></arabic>
-            <transliteration>Allahumma bika asbahna wa bika amsayna</transliteration>
-            <translation>O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening.</translation>
+            <notes>Recite:</notes>
+            <arabic>َالّٰلُهَّمَاِجْرَنامِْنُكِّلَنارٍ ❁ َالّٰلُهَّمَاِجْرَنامِْن
+الدْنَيِوَّيِة ❁ َالّٰلُهَّمَاِجْرَنامِْن
+الدينَِّيِةَوُّ
+ِفْتَنِةّ۪
+الزَمانِ ❁ َالّٰلُهَّمَاِجْرَنامِْنِفْتَنِة
+ِفْتَنِةٰاِخِرَّ
+السْفَيانِ ❁ َالّٰلُهَّمَاِجْرَنا
+الَْم۪سيحَِّ
+الدَّجالَِوُّ
+اتَوالَْبلَِّيِ
+َتَواْلِبْدعَِّيِ
+الالِ
+الضَ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Allahumma ajirnā min kulli-nār.
+Allahumma ajirnā min fitnatid-dīniyyati wad-dunyawiyyah.
+Allahumma ajirnā min fitnati ākhiriz-zamān.
+Allahumma ajirnā min fitnatil masīḥid-dajjāli was-sufyān.
+Allahumma ajirnā minaḍ-ḍalālāti wal bid‘iy-yāti wal baliyyāt.
+            </transliteration>
+            <translation>
+O God protect us from all fire.
+O God protect us from the trials of religious and worldly affairs.
+O God protect us from the trial and temptation of the end of time.
+O God, protect us from the trials of Masih al-Dajjal and Sufyan.1 O God, protect us from going astray, distorting religion, and the calamities.
+are mentioned in various hadiths about the end of times.
+While the interpretation of such hadiths needs thoughtful reflection and can vary; the basic idea here is to seek refuge from all kinds of temptations and distortions of truth that can become popular and forceful in a given age.
+[Editors]
+            </translation>
+        </card>
+        <card>
+            <arabic>ارِة
+النْفِ
+َالّٰلُهَّمَاِجْرَنامِْنَشِّرَّ
+سْاالََّمَ
+ارِ
+َالّٰلُهَّمَاِجْرَنامِْنُشُرِ
+ورالُّنُفِ
+وسْاالََّمَ
+اباْلَقْبِر
+اْلفِْرَعْونَِّيِة ❁ َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+ابَيْوِماْلقِٰيَمِة ❁ َالّٰلُهَّم
+َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+ابَجَهَّنَم ❁ َالّٰلُهَّمَاِجْرَنامِْن
+َاِجْرَنامِْنَعذَِ
+ارَقْهِركَ
+َعذَابَِقْهِركَ ❁ َالّٰلُهَّمَاِجْرَنامِْنَنِ
+۪يرانِ
+❁ َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+اباْلَقْبِرَوالّنَ
+اَللَّهُمَّ أَجِرْنَا مِنْ شَرِّ النِّسَاءِ ❁
+اَللَّهُمَّ أَجِرْنَا مِنْ بَلَاءِ النِّسَاءِ ❁
+اَللَّهُمَّ أَجِرْنَا مِنْ فِتْنَةِ النِّسَاءِ ❁
+            </arabic>
+            <transliteration>
+Allahumma ajirnā min sharrin-nafsil ammārah.
+Allahumma ajirnā min shurūrin-nufūsil ammārātil fir‘awniyyah.
+Allahumma ajirnā min sharrin-nisāʼ.
+Allahumma ajirnā min balāʼin-nisāʼ.
+Allahumma ajirnā min fitnatil-nisāʼ.
+Allahumma ajirnā min ‘adhābil qabr.
+Allahumma ajirnā min ‘adhābi yawmil qiyāmah.
+Allahumma ajirnā min ‘adhābi jahannam.
+Allahumma ajirnā min ‘adhābi qahrik.
+Allahumma ajirnā min nāri qahrik.
+Allahumma ajirnā min ‘adhābil qabri wan-nīrān.
+            </transliteration>
+            <translation>
+O God, protect us from the evil of the deluded ego.
+O God, protect us from the evils of the Pharaoh-like egos.
+O God, protect us from the evil of women.
+O God, protect us from the tribulation of women.
+O God, protect us from the temptation of women.
+O God, protect us from suffering in the grave.
+O God, protect us from suffering on the Resurrec- tion Day.
+O God, protect us from the suffering of hell.
+O God, protect us from the punishment of Your sway (overwhelming subduance).
+O God, protect us from the fire of Your sway.
+O God protect us from suffering in the grave and the fire.
+            </translation>
+        </card>
+        <card>
+            <arabic>السْمَعِةَوالُْعُجِب
+الرَيآِءَوُّ
+َالّٰلُهَّمَاِجْرَنامَِنِّ
+اوِزالُْملِْحدَ۪
+َواْلَفْخِرَالّٰلُهَّمَاِجْرَنامِْنَتَجُ
+ين ❁ َالّٰلُهَّم
+❁ َالّٰلُهَّمَاِجْرَنامِْنَشِّرالُْمَنافِقَ۪
+ين ❁ َالّٰلُهَّمَاِجْرَناَوَاِجْر
+َاِجْرَنامِْنِفْتَنِةاْلَفاسِقَ۪
+َوالَِدْيَناَوطَلََبَةَرَسآئِِلالُّنِ
+ين۪
+الصادِقَ۪
+ورَّ
+يمِ
+۪ين
+انَوَاْحَبَابَناالُْمْؤِمنَ
+ِخْدَمِةاْلُقْرٰانَِوْاالَ۪
+النِ
+ينَوَاْقِرَبآَئَناَوَاْجَدَادَنامَِنَّ
+الُْمْخلِ۪صَ
+            </arabic>
+            <transliteration>
+Allahumma ajirnā minar-riyā’i was-sum‘ati wal ‘ujubi wal fakhr.
+Allahumma ajirnā min tajāwuzil mulḥidīn.
+Allahumma ajirnā min sharril munāfiqīn.
+Allahumma ajirnā min fitnatil fāsiqīn.
+Allahumma ajirnā wa ajir wālidaynā wa ṭalabata rasā’ilin-nūriṣ-ṣādiqīna fī khidmatil qur’āni wal īmāni wa aḥbābanal mu’minīnal mukhliṣīna wa aqribā’anā wa ajdādanā minan-nār.
+            </transliteration>
+            <translation>
+O God protect us from showing off, fame, arrogance and boasting.
+O God, protect us from the transgres- sion of the deniers of truth.
+O God, protect us from the evils of the hypocrites.
+O God, protect us from the harm of the iniquitous.
+O God, protect us from fire, and also protect our parents, the students of the Risale-i Nur, who are steadfast in the service of the Qur’an and faith, our ancestors, our believer friends, who devote themselves unto God alone, and our relatives and ancestors.
+            </translation>
+        </card>
+        <card>
+            <notes>Continue reciting with palms turned up:</notes>
+            <arabic>ار ❁ َالّٰلُهَّم
+ِبَعْفِوكََياُم۪جُيرِبَفْضلَ
+ِكَياَغَّفُ
+َاْدِخْلَناالَْجَّنَةَمَعْاالَْبَرِار ❁ َالّٰلُهَّمَاْدِخْلَنا
+الَْجَّنَةَمَعْاالَْبَرِار ❁ َالّٰلُهَّمَاْدِخْلَناَوَاْدِخْل
+هللَعْنُه) َو
+ُاْسَتاَذَناَسعَ۪
+(رِضَياُ
+ورسِيَ
+يدالُّنْ
+َوالَِدْيَناَوطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+            </arabic>
+            <transliteration>
+Bi‘afwika yā mujīr, bifaḍlika yā ghaffār.
+Allahumma adkhilnal jannata ma‘al abrār.
+Allahumma adkhilnal jannata ma‘al abrār.
+Allahumma adkhilnā wa adkhil ustādhanā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa ṭalabati rasā’ilin-nūriṣ-ṣādiqīna
+            </transliteration>
+            <translation>
+We seek Your forgiveness, O You who grants refu- ge, we seek Your favor and blessing O Most Forgi- ving! O God, admit us into Paradise along with the truly virtuous.
+Admit us, and admit our teacher Said Nursi (may God be pleased with him), our parents, the students of the Risale-i Nur,
+            </translation>
+        </card>
+        <card>
+            <arabic>َواِْخَواَنَناَوَاَخَواِتَناَوَاْقِرَبآَئَناَوَاْجَدَادَنا
+فىِخْدَمِة
+ين۪
+۪ينالُْمْخلِ۪صَ
+َوَاْحَبَابَناالُْمٴوِْمنَ
+اعِة
+يمانَِواْلُقْرٰانَِالَْجَّنَةَمَعْاالَْبَرِارِبَشَفَ
+ْاالَ۪
+ارَوَاْصَحاِبِه
+ارَوٰاِلِهْاالَطَْهِ
+َنِبِّيَكالُْمْخَتِ
+ْاالَْخَيِ
+ارَوَسّلِْمَماَدَامالَّْيُلَوَّ
+ارٰامَ۪
+النَهُ
+لربالْعالَم۪ين ❁
+َوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+wa ikhwānanā wa akhawātinā wa aqribā’anā wa ajdādanā wa aḥbābanal mu’minīnal mukhliṣīna fī khidmatil īmāni wal qur’ān, aljannata ma‘al abrār, bishafā‘ati nabiyyikal mukhtār, wa ālihil aṭhār, wa aṣḥābihil akhyār, wa sallim mā dāmal laylu wan-nahār, āmīn wal ḥamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+all our brothers and sisters, our relatives, our an- cestors, and our believing friends, who are ste- adfast in the service of the Qur’an and faith, and who devote themselves unto God alone…admit us all into Paradise with the truly virtuous.
+Admit us, through the pleading of Your Chosen Messenger, his pure family, and his righteous companions.
+And, bless them forever.
+Amen.
+All praise is due to the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>هللَوالَْحْمُدِِ
+اناِ
+اهلل
+لَوَ
+الِالَٰهِاَّ
+ُسْبَحَ
+اهللَوُ
+الُ
+َاْكَبُرَوَلَحْولََوَلُقَّوَةاَِّلِباِ
+هللالَْعلِِّى
+الْع۪ظيم❁
+            </arabic>
+            <transliteration>
+Subḥān-allahi wal ḥamdu lillahi wa lā ilāha illal- lahu wal-lahu akbar, wa lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+            </transliteration>
+            <translation>
+Limitless in His glory is God.
+All praise is due to God alone, there is no deity except God, and God is greater than all.
+There is no power nor strength ex- cept with God, the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite āyat al-kursī (“verse of the throne”) from</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَٓ
+ومَلَتْأُخذُُه
+لِالَٰهاَِّلُهَۚوَالَْحُّياْلَقُّيُۚ
+َاُ
+السٰمَوِ
+اتَوَمافِي
+سَِنٌةَوَلَنْوٌم
+ضطَمْنَذااَّلذ۪يَيْشَفُععِْنَدُٓهاَِّلِباِْذنِه۪
+ْالَْرِ
+َيْعلَُمَماَبْيَنَاْيدِ۪يهْمَوَماَخْلَفُهْمَۚوَلُي۪حيطَُ
+ِبَشْيٍءمِْنعِلْمِه۪ٓاَِّلِبَماَشآَءَوسَِعُكْرسُِّيُه
+السٰمَوِ
+ضَوَلَيُؤُدُهِحْفظُُهَمۚاَوُهَو
+اتَوْالَْرَۚ
+الْعلِيالْع۪ظيم 255
+ََُُّ
+            </arabic>
+            <transliteration>
+the Qur’an, Sura al-Baqarah, 2:255.
+Bismil-lāhir-raḥmānir-raḥīm Allahu lā ilāha illā huwal ḥayyul qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahū mā fis- samāwāti wa mā fil arḍ, man dhal-ladhī yashfa‘u ‘indahū illā biidhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum wa lā yuḥīṭūna bishay’in- min ‘ilmihi illā bimā shā’, wasi‘a kursiyyuhus- samāwāti wal arḍ, wa lā ya‘ūduhū ḥifẓuhumā wa huwal ‘aliyyul ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God, there is no deity except Him; the Ever-Living, the Self-Subsistent Fount of all being.
+Neither slumber overtakes Him, nor sleep.
+His is all that is in the heavens and all that is on earth.
+Who is there that could intercede before Him, unless it be by His permission? He knows all that lies open before them and all that is hidden from them, whereas they can attain to nothing of His knowledge except that which He wills [them to attain].
+His eternal throne overspreads the heavens and the earth, and their upholding wearies Him not.
+And He alone is the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite 33 times each: Recite:</notes>
+            <arabic>اناِ
+هلل
+• ُسْبَحَ
+• َالَْحْمُدِِ
+هللَاْكَبُر
+• َاُ
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+َيُمُ
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍءَقدٌ۪
+صير ❁
+َوِالَْيِهالَْمُ۪
+            </arabic>
+            <transliteration>
+• Subḥān-allah
+            </transliteration>
+            <translation>
+God is exalted (from any fault, injustice or shortcoming) • Alḥamdu lillah All praise is due to God alone • Allahu akbar God is greater (than all) Lā ilāha illal-lahu waḥdahu lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, bi yadihil khayr, wa huwa ‘alā kulli shay’in qadīr, wa ilayhil maṣīr.
+There is no deity except the One God, in whose divinity none has a share.
+His is all dominion, and to Him all praise is due.
+He grants life and deals death, and He is the Living One who dies not.
+In His hand is all the good; He has the power to will anything.
+And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>And, recite (33 times):</notes>
+            <arabic>اعلَْمَاَّنُه
+َْف
+اهلل
+َّلِالَٰهِا
+ُال
+ُِمَحَّمٌدَرُسولُا
+اهللَتَعالٰىَعلَْيِه
+ُهللَصَّلى
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, offer your personal prayers.
+Then, say once, (as it is in the Qur’anic verse in Sura Muhammad, 47:19) Fa‘lam annahu Know that there is Lā ilāha illal-lah No deity except God.
+            </transliteration>
+            <translation>
+Say: Muḥammadun rasūlul-lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+Muhammad is God’s messenger -peace and bles- sings of God, the Exalted, be upon him.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite (10 times): Recite the following Qur’anic verse:</notes>
+            <arabic>ينُمَحَّمٌد
+لِالَٰهِاَّ
+اهللَالَْملُ
+الُ
+ِكالَْحُّقالُْم۪بُ
+َرُسولُاِ
+هللَصادُِقالَْوْعدِْاالَمُ۪
+ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+النِبِّىَيآَاُّيَها
+وملٰٓئِكََتُهُيَصُّلَ
+اَِّناَ
+ونَعلَىَّ
+هللَ
+يما
+اَّلذَ۪
+ينٰاَمُنواَصُّلواَعلَْيِهَوَسّلُِمواَتْسلً۪
+            </arabic>
+            <transliteration>
+Lā ilāha illal-lah, al-malikul ḥaqqul mubīn, muḥammadun rasūlul-lah, ṣādiqul wa‘dil amīn.
+            </transliteration>
+            <translation>
+There is no deity save God, the Ultimate Sovereign, the Ultimate Truth, the Manifest and Manifesting.
+Muhammad is God’s messenger; he is trustworthy, always true to his promise.
+Bismil-lāhir-raḥmānir-raḥīm İnnal-lāha wa malā’ikatahū yuṣallūna ‘alan- nabiy, yā ayyuhal ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā.
+In the name of God, the Most Merciful, the Most Compassionate.
+God and His angels send blessings on the Prophet.
+O you who believe! Send your blessings onto him, and salute him with all respect.
+(Qur’an, Sura al- Aḥzāb, 33:56)
+            </translation>
+        </card>
+        <card>
+            <arabic>لََّبْيَك
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Then say: Labbayk! Yes, indeed! Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثِيًرا
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+۪يراَكثً
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrān kathīrā.
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots and lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>َصِّلَوَسّلِْمَياَرِّبَعلٰىَح۪بيِبَكُمَحَّمدٍ
+ينَوَعلٰىٰالِ
+يعْاَ
+الْنِبَيآِءَوالُْمْرَسلَ۪
+َوَعلٰىَجمِ۪
+ينَوالَْحْمُدِِ
+ينٰامَ۪
+ُكٍّلَوَصْحِبُكٍّلَاْجَمعَ۪
+َرِّبالَْعالَمَ۪
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+َياَرُسولَاِ
+هلل
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+يباِ
+هلل
+َياَح۪بَ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+ينَوْحِىاِ
+هلل
+َياَامَ۪
+            </arabic>
+            <transliteration>
+Then say: Ṣalli wa sallim yā rabbi ‘alā ḥabībika muḥammadin wa ‘alā jamī‘il anbiyāi wal mursalīn wa ‘alā āli kullin wa ṣaḥbi kullin ajma‘īn, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+My Sustainer, bestow blessings and peace on your beloved Muhammad and on all of the prophets and messengers, and on all of their families and companions.
+Amen.
+All praise is due to God alone,
+            </transliteration>
+            <translation>
+the Sustainer of all the worlds.
+Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā rasūl-allah.
+Endless blessings and endless peace be upon you, O Messenger of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā ḥabīb-allah.
+Endless blessings and endless peace be upon you, O beloved of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā amīna waḥyil-lah.
+Endless blessings and endless peace be upon you, O trustee of God’s revelation!
+            </translation>
+        </card>
+        <card>
+            <arabic>ارْكَعلٰىَسِّيدَِنا
+َالّٰلُهَّمَصِّلَوَسّلِْمَوَبِ
+ُمَحَّمدٍَوَعلٰىٰالِهَ۪وَاْصَحاِبهِ۪بَعَدِدَاْوَرِ
+ارَوَقطََرِ
+اتْاالَْمطَِ
+اجاْلِبَحِ
+ْاالَْشَجِ
+ارَوَاْمَوِ
+َوْاغفِْرَلَناَوْارَحْمَناَوالْطُْفِبَناَوِبُاْسَتاِذَنا
+هللَعْنُه) َوَوالَِدْيَنا
+(رِضَياُ
+ور۪سيَ
+َسع۪يدِالُّنْ
+ينَيآِالَٰهَناِبكُِّل
+َوِبطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+الٍةِمْنَهآَاْشَهُدَاْنَٓ
+اهللَوَاْشَهُد
+لِالَٰهِاَّ
+َصَ
+الُ
+َاَّنُمَحَّمًداَرُسولُاِ
+اهللَتَعالٰىَعلَْيِه
+هللَصَّلىُ
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, say: Allahumma ṣalli wa sallim wa bārik ‘alā sayyidinā muḥammadin wa ‘alā ālihi wa aṣḥābihī bi‘adadi awrāqil ashjār, wa amwājil biḥār, wa qaṭarātil amṭār.
+Waghfir lanā warḥamnā walṭuf bina wa bi ustādhinā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa bitạlabati rasā’ilin-nūriṣ ṣādıqīn yā ilāhanā bikulli ṣalātin minhā ashhadu an lā ilāha illal-lah, wa ashhadu anna muḥammadan rasūlul- lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+            </transliteration>
+            <translation>
+O God, bestow blessings and peace on our master Muhammad and on his family and companions, to the number of the leaves on the trees, the waves of the seas and the drops of rain.
+With each of these blessings, O God, forgive our sins, have mercy on us, and be graceful to us and our teacher Said Nursi (may God be pleased with him), our parents and the truthful students of the Risale-i Nur.
+I tes- tify that there is no deity except God.
+And, I testify that Muhammad, may the Exalted God’s peace and blessings be upon him, is His messenger.
+            </translation>
+        </card>
+        <card>
+            <notes>Now, recite the following invocation of Beautiful</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَتَعالَْيَتَياَرْحٰمُنَاِجْرَنا
+ُسْبَحاَنَكَيآَاُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+يمَتَعالَْيَتَياَك۪رُ
+ُسْبَحاَنَكَياَر۪حُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+ُسْبَحاَنَكَياَحمُ۪
+يدَتَعالَْيَتَياَح۪كُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Names of God: Bismil-lāhir-raḥmānir-raḥīm
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate Subḥānaka yā Allah, ta‘ālayta yā Raḥmān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O God! You are the exalted one, O Most Mer- ciful! Forgive us and protect us from the fire, O Source of All Mercy! Subḥānaka yā Raḥīm, ta‘ālayta yā Karīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Merciful! You are the exalted one, O Most Generous! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥamīd, ta‘ālayta yā Ḥakīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Eternally Praised! You are the exalted one, O All-Wise! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </translation>
+        </card>
+        <card>
+            <arabic>ِكَاِجْرَنا
+يدَتَعالَْيَتَياَملُ
+ُسْبَحاَنَكَياَم۪جُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+الُمَاِجْرَنا
+وسَتَعالَْيَتَياَسَ
+ُسْبَحاَنَكَياُقُّدُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياُمْؤمُِنَتَعالَْيَتَياُمَهْيمُِنَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارَاِجْرَنا
+ُسْبَحاَنَكَياَع۪زُيزَتَعالَْيَتَياَجَّبُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Majīd, ta‘ālayta yā Malik, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Glorius One! You are the exalted one, O Ultimate Sovereign! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Quddūs, ta‘ālayta yā Salām, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Holy! You are the exalted one, O Peace! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Mu’min, ta‘ālayta yā Muhaymin, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Giver of Faith! You are the exalted one, O Guardian! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Azīz, ta‘ālayta yā Jabbār, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Almighty! You are the exalted one, O Omni- potent Compeller! Forgive us and protect us from the fire.Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياُمَتكَِّبُرَتَعالَْيَتَياَخالُِقَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَيآَاَّولَُتَعالَْيَتَيآٰاِخُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياظَاهُِرَتَعالَْيَتَياَباطُِنَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارُئَتَعالَْيَتَياُمَصِّوُرَاِجْرَنا
+ُسْبَحاَنَكَياَبِ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Mutakabbir, ta‘ālayta yā Khāliq, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Possessor of all greatness! You are the exalted one, O Creator! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Awwal, ta‘ālayta yā Ākhir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fa- ult, O First! You are the exalted one, O Last! Forgive us and protect us from the fire.
+Source of All Mercy! Subḥānaka yā Ẓāhir, ta‘ālayta yā Bāṭin, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Manifest One! You are the exalted one, O Hidden One! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Bāri’, ta‘ālayta yā Muṣawwir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Maker! You are the exalted one, O Shaper (of all forms and appearances)! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ابَاِجْرَنا
+ابَتَعالَْيَتَياَوَّهُ
+ُسْبَحاَنَكَياَتَّوُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَباعُِثَتَعالَْيَتَياَوِارُثَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+يمَتَعالَْيَتَياُمقُ۪
+ُسْبَحاَنَكَياَقدُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Tawwāb, ta‘ālayta yā Wahhāb, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Accepter of Repentance! You are the exal- ted one, O the Giver of all gifts! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Bā‘ith, ta‘ālayta yā Wārith, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O You who resurrect (from sleep, ignorance, and death) You are the exalted one, O Inheritor who remains after all else will have passed away! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Qadīm, ta‘ālayta yā Muqīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Pre-eternal who precedes all! You are the exalted one, O Ever-lasting One! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياَفْرُدَتَعالَْيَتَياِوْتُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارَاِجْرَنا
+ورَتَعالَْيَتَياَسَّتُ
+ُسْبَحاَنَكَياُنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يلَاِجْرَنا
+يلَتَعالَْيَتَياَجمُ۪
+ُسْبَحاَنَكَياَجلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَقاهُِرَتَعالَْيَتَياَقادُِرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Fard, ta‘ālayta yā Witr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Unique One! You are the exalted one, O Single! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Nūr, ta‘ālayta yā Sattār, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Light! You are the exalted one, O Conce- aler, who covers, hides faults, provides shelter! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Jalīl, ta‘ālayta yā Jamīl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Majestic One! You are the exalted one, O Most Beautiful! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Qāhir, ta‘ālayta yā Qādir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O You who alone holds sway! You are the exalted one, O All-Powerful! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يكَتَعالَْيَتَياُمْقَتدُِرَاِجْرَنا
+ُسْبَحاَنَكَياَملُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+الُمَاِجْرَنا
+يمَتَعالَْيَتَياَعَّ
+ُسْبَحاَنَكَياَعلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ورَاِجْرَنا
+يمَتَعالَْيَتَياَغُفُ
+ُسْبَحاَنَكَياَع۪ظُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ودَاِجْرَنا
+يمَتَعالَْيَتَياَوُدُ
+ُسْبَحاَنَكَياَحلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Malīk, ta‘ālayta yā Muqtadir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O the Sovereign! You are the exalted one, O You who determines all things! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Alīm, ta‘ālayta yā ‘Allām, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Source of all Knowledge! You are the exal- ted one, O You who alone fully knows all things! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Aẓīm, ta‘ālayta yā Ghafūr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Tremendous! You are the exalted one, O Much Forgiving! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥalīm, ta‘ālayta yā Wadūd, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Forbearing! You are the exalted one, O All-Embracing in His love! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يدَتَعالَْيَتَياَشاهُِدَاِجْرَنا
+ُسْبَحاَنَكَياَش۪هُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَك۪بُيرَتَعالَْيَتَياُمَتَعالَُاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يفَاِجْرَنا
+ورَتَعالَْيَتَيالَ۪طُ
+ُسْبَحاَنَكَياُنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يلَاِجْرَنا
+يعَتَعالَْيَتَياَكفُ۪
+ُسْبَحاَنَكَياَسمُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Shahīd, ta‘ālayta yā Shāhid, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Witness! You are the exalted one, O Tes- timony Who witnesses all! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Kabīr, ta‘ālayta yā Muta‘āl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Great One! You are the exalted one, O Exalted! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Nūr, ta‘ālayta yā Laṭīf, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Light! You are the exalted one, O Gracious One! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Samī‘, ta‘ālayta yā Kafīl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O All-Hearing! You are the exalted one, O Guarantor! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يبَتَعالَْيَتَياَب۪صُيرَاِجْرَنا
+ُسْبَحاَنَكَياَق۪رُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ينَاِجْرَنا
+ُسْبَحاَنَكَياَحُّقَتَعالَْيَتَياُم۪بُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+ُسْبَحاَنَكَياَرُٔوُفَتَعالَْيَتَياَر۪حُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياطَاهُِرَتَعالَْيَتَياُمطَِّهُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Qarīb, ta‘ālayta yā Baṣīr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Near One! You are the exalted one, O All- Seer! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥaqq, ta‘ālayta yā Mubīn, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Ultimate Truth! You are the exalted one, O Manifest and manifesting! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ra’ūf, ta‘ālayta yā Raḥīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Clement! You are the exalted one, O Most Merciful! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ṭāhir, ta‘ālayta yā Muṭahhir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Pure One! You are the exalted one, O You Who purifies! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياُمَجِّمُلَتَعالَْيَتَياُمَفِّضُلَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياُمظِْهُرَتَعالَْيَتَياُمْنعُِمَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+انَاِجْرَنا
+انَتَعالَْيَتَياُسلْطَُ
+ُسْبَحاَنَكَياَدَّيُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+انَاِجْرَنا
+ُسْبَحاَنَكَياَحَّنُ
+انَتَعالَْيَتَياَمَّنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Mujammil, ta‘ālayta yā Mufaḍḍil, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Beautifier! You are the exalted one, O Bes- tower of favors and ranks! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Muẓhir, ta‘ālayta yā Mun‘im, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Manifester! You are the exalted one, O Giver of blessings! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Dayyān, ta‘ālayta yā Sulṭān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Requiter of deeds! You are the exalted one, O True Sovereign! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥannān, ta‘ālayta yā Mannān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Kind! You are the exalted one, O Most Beneficent! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَيآَاَحُدَتَعالَْيَتَياَصَمُدَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ومَاِجْرَنا
+ُسْبَحاَنَكَياَحُّىَتَعالَْيَتَياَقُّيُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَعْدلَُتَعالَْيَتَياَحكَُمَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+وسَاِجْرَنا
+ُسْبَحاَنَكَياَفْرُدَتَعالَْيَتَياُقُّدُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Aḥad, ta‘ālayta yā Ṣamad, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Only One! You are the exalted one, O You onto whom everything depends! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥayy, ta‘ālayta yā Qayyūm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Ever-Living! You are the exalted one, O Self-Subsistent Fount of All Being! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Adl, ta‘ālayta yā Ḥakam, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Just! You are the exalted one, O Judge! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Fard, ta‘ālayta yā Quddūs, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Unique! You are the exalted one, O Holy! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <notes>Open up your hands for the following du‘ā:</notes>
+            <arabic>ُسْبَحاَنَكٰاهًِّياَشراهًِّياَتَعالَْيَتَٓ
+الَاْنَت
+لِالَٰهِاَّ
+(رِضَي
+َاِجْرَناَوَاِجْرُاْسَتاَذَناَسعَ۪
+ور۪سيَ
+يدالُّنْ
+اهللَعْنُه) َوَوالَِدْيَناَواِْخَواَنَناَوَاَخَواتِنَاَو
+ورَوُرَفَقآَئَناَوَاْقِرَبآَءَناَو
+طَلََبَةَرَسآئِِلالُّنِ
+َاْحَبَابَناالُْمْخلِ۪صَ
+            </arabic>
+            <transliteration>
+Subḥānaka āhiyyan sharāhiyyan ta‘ālayta lā ilāha illa anta ajirnā wa ajir ustādhanā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa ikhwā- nanā wa akhawātanā wa ṭalabata rasā’ilin-nūri wa rufaqā’anā wa aqribā’anā wa aḥbābanal mukhliṣīna...
+You are free from any fault, injustice or shortco- ming, You are Self-Sufficient and Transcendent,2 You are the exalted one, there is no deity except You.
+Protect us and protect our teacher, our pa- rents, our brothers and sisters, the students of the Risale-i Nur, our companions, our relatives, our faithful friends who devote themselves unto God alone… of Prophet Moses (peace be upon him) and to the Hebrew phrase ahyah-ashar-ahyah.
+That is, when God spoke to him directly at the burning bush in the Valley of Tuwa, God de- scribed Himself as ahyah-ashar-ahyah, meaning “I am what I am.” It denotes that God is self-sufficient and transcendent.
+In the Qur’an, God also describes Himself to Prophet Moses as inni ana allahu rabbu al-‘alamin, i.e.
+“I even, I am God,
+            </transliteration>
+            <translation>
+the Sustainer of all worlds.” (Sura Qasas, 28:30)
+            </translation>
+        </card>
+        <card>
+            <arabic>احَفظَْنامِْنَشِّر
+النِ
+مَِنَّ
+ارَومِْنُكِّلَنارٍَوْ
+الشْيطَانَِومِْنَشِّرالِْجِّنَوْاِ
+الْنَسانِ
+سَوَّ
+النْفِ
+الالِ
+َتَوْاِ
+اللَْحاِد
+الضَ
+َومِْنَشِّراْلِبْدَعِةَوَّ
+َوُّ
+الطْغَيانِ
+            </arabic>
+            <transliteration>
+Turn hands downward: minan-nār wa min kulli nār, waḥ-faẓnā min sharrin-nafsi wash-shayṭān, wa min sharril jinni wal insān, wa min sharril bid‘ati waḍ-ḍalālāti wal ilḥādi waṭ-ṭughyān… from fire and from all fires.
+Guard us from the evils of the ego and the Satan, from the evils the jinns and the humans, and from the evils of going astray, deviating and tyranny.
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ارِبَرْحَمتَ
+ِبَعْفِوكََياُم۪جُيرِبَفْضلَ
+ِكَياَغَّفُ
+الرِ
+احمَ۪
+َياَاْرَحَمَّ
+اعِةَنِبِّيَك
+َالّٰلُهَّمَاْدِخْلَناالَْجَّنَةَمَعْاالَْبَرِارِبَشَفَ
+ينَوالَْحْمُدِِ
+الُْمْخَتِ
+لَرِّبالَْعالَمَ۪
+ارٰامَ۪
+            </arabic>
+            <transliteration>
+Turn your hands upward again: bi‘afwika yā mujīr, bifaḍlika yā ghaffār, biraḥmatika yā arḥamar-rāḥimīn.
+Allahumma adkhilnal jannata ma‘al abrār, bishafā‘ati nabiyyikal mukhtār, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+We seek Your forgiveness O You who grant refuge, we seek Your favor and blessing O Most Forgiving, we seek Your mercy O Most Merciful.
+O God, admit us into Paradise with the truly virtuous, by the ple- ading of Your chosen prophet.
+Amen, and all praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the Qur’anic passage from the end of al-</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+ابالَْجَّنِۜة
+النِ
+ابَّ
+ارَوَاْصَحُ
+َلَيْسَت۪وٓيَاْصَحُ
+۝لَْوَاْنَزْلَنا
+ابالَْجَّنِةُهُماْلَفٓائُِزَ
+َاْصَحُ
+ٰهذَااْلُقْرٰاَنَعلٰىَجَبٍللََرَاْيَتُهَخاشًِعاُمَتَصِّدًعا
+مِْنَخْشَيِةاِ
+هللَۜوِتلَ
+ِلنِ
+ْكْالَْمَثالَُنْضِرُبَهالَّ
+لََعَّلُهْمَيَتَفكَُّرَ
+            </arabic>
+            <transliteration>
+Ḥashr, Q.
+59:20-24.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+(20) Not equal are those who are headed for the fire and those who are headed for paradise: those who are headed for paradise - it is they, they [alone] who shall triumph! (21) Had We [God] bestowed this Qur’an from on high upon a mountain, you would indeed see it humbling itself, breaking asunder for awe of God.
+And [all] such parables We propound unto human beings, so that they might [learn to] reflect.
+            </translation>
+        </card>
+        <card>
+            <arabic>ُهَواهللُاَّلذ۪يَٓ
+لِالَٰهاَِّلُهَۚوَعالُِمالَْغْيِب
+حيم 22
+هلل
+َوَّ
+۝ُهَواُ
+الرُ۪
+الرْحٰمُنَّ
+الشَهَادِۚةُهَوَّ
+اَّلذ۪يَٓ
+السَلُم
+لِالَٰهاَِّلُهَۚوَالَْملُ
+ِكاْلُقُّدُ
+وسَّ
+ارالُْمَتكَِّبُۜر
+الُْمْؤمُِنالُْمَهْيمُِنالَْع۪زُيزالَْجَّبُ
+اناِ
+هللَعَّماُيْشِرُكَ
+ُسْبَحَ
+۝ُهَواهللُ
+ارُئالُْمَصِّوُرلَُهْالَْسَمآُءالُْحْسٰنى
+الَْخالُِقالَْبِ
+السٰمَوِ
+ضَوُهَو
+اتَوْالَْرِۚ
+ُيَسِّبُحلَُهَمافِيَّ
+الْع۪زيزالْح۪كيم 24
+ََُُ
+            </arabic>
+            <transliteration>
+(22) God is the one except whom there is no deity: the one who knows all that is beyond the reach of created beings’ perception, as well as all that can be witnessed by a creature’s senses or mind: He is the Most Gracious, the Dispenser of Grace.
+(23) God is the one except whom there is no deity: the Sovereign Supreme, the Holy, the One with whom all salvation rests, the Giver of Faith, the One who determines what is true and false, the Almighty, the One who subdues wrong and resto- res right, the One to whom all greatness belongs! Utterly remote is God, in His limitless glory, from anything to which people may ascribe a share in His divinity! (24) He is God, the Creator, the Maker who shapes all forms and appearances! His [alone] are the attributes of perfection.
+All that is in the heavens and on earth extols His limitless glory: for He alone is Almighty, Truly Wise!
+            </transliteration>
+            <translation>
+            </translation>
         </card>
     </set>
 
-    <set id="set2" name="Set 2: Evening Adhkar">
+    <set id="zuhr" name="Zuhr – Noon Prayer">
         <card>
-            <notes>Recite once</notes>
-            <arabic>اَللَّهُمَّ أَجِرْنَا مِنْ شَرِّ النَّفْسِ الْأَمَّارَةِ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ شُرُورِ النُّفُوسِ الْأَمَّارَاتِ الْفِرْعَوْنِيَّةِ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ الْقَبْرِ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ يَوْمِ الْقِيَامَةِ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ جَهَنَّمَ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ قَهْرِكَ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ نَارِ قَهْرِكَ
-
-اَللَّهُمَّ أَجِرْنَا مِنْ عَذَابِ الْقَبْرِ وَالنِّيرَانِ</arabic>
-            <transliteration>Amsayna wa amsal-mulku lillah</transliteration>
-            <translation>We have entered the evening and with it all sovereignty belongs to Allah.</translation>
+            <notes>After the prayer finishes, open up your hands in</notes>
+            <arabic>ارْكَت
+السَ
+السَ
+الُمَتَبَ
+الُمَوِمْنَكَّ
+َالّٰلُهَّمَاْنَتَّ
+ِكرام ❁
+َياَذاالَْجَ
+اللَِوْاالَِْ
+            </arabic>
+            <transliteration>
+prayer, and say: Allahumma antas-salām, wa minkas-salām, tabārakta yā dhal jalāli wal ikrām.
+            </transliteration>
+            <translation>
+O God You are Peace (the Source of Peace and Safety), and from You is peace, Blessed are You, O the One full of majesty and generosity.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+َسِّيدَِناُمَحَّمدٍَصَ
+الًةُتْن۪جيَناِبَهامِْنَجمِ۪
+ْاالَْهَوالَِوْاالَٰفِ
+اتَوَتْق۪ضىَلَناِبَهآَجمَ۪
+اجِ
+السِّيَئِ
+الَْحَ
+اتَوُتطَِّهُرَناِبَهامِْنَجمِ۪
+يعَّ
+الدَرَجِ
+اتَوُتَبّلُِغَنا
+َوَتْرَفُعَناِبَهاعِْنَدكََاْعلَىَّ
+يعالَْخْيَرِ
+ِبَهاَاْقٰصىالَْغَايِ
+اتمِْنَجمِ۪
+فِىالَْحَياِةَوَبْعَدالَْمَمِ
+اتٰامَ۪
+ينَياُم۪جَ
+لربالْعالَم۪ين ❁
+الدَعَوِ
+اتَوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+Continue to pray saying: Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad, ṣalātan tunjīnā bihā min jamī‘il ahwāli wal āfāt, wa taqḍī lanā bihā jamī‘al ḥājāt, wa tuṭahhirunā bihā min jamī‘is- sayyi’āt, wa tarfa‘una bihā ‘indaka a‘lad-darajāt, wa tuballighunā bihā aqṣal ghāyāt, min jamī‘il khayrāti fil ḥayāti wa ba‘dal mamāt, āmīn yā mujībad-da‘awāt, wal ḥamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+O God, shower blessings on our master Muham- mad and on his family, such blessings by means of which You may relieve us of all anxieties and calamities; You may satisfy all our needs; You may clean us of all evils; You may raise us to the hig- hest positions in Your presence; and by means of which You may lead us to the utmost limit of our aspirations in whatever is best in this life and after death.
+Amen, O Answerer of Prayers.
+All praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>هللَوالَْحْمُدِِ
+اناِ
+اهلل
+لَوَ
+الِالَٰهِاَّ
+ُسْبَحَ
+اهللَوُ
+الُ
+َاْكَبُرَوَلَحْولََوَلُقَّوَةاَِّلِباِ
+هللالَْعلِِّى
+الْع۪ظيم❁
+            </arabic>
+            <transliteration>
+Subḥān-allahi wal ḥamdu lillahi wa lā ilāha illal- lahu wal-lahu akbar, wa lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+            </transliteration>
+            <translation>
+Limitless in His glory is God.
+All praise is due to God alone, there is no deity except God, and God is greater than all.
+There is no power nor strength ex- cept with God, the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite āyat al-kursī (“verse of the throne”) from</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَٓ
+ومَلَتْأُخذُُه
+لِالَٰهاَِّلُهَۚوَالَْحُّياْلَقُّيُۚ
+َاُ
+السٰمَوِ
+اتَوَمافِي
+سَِنٌةَوَلَنْوٌم
+ضطَمْنَذااَّلذ۪يَيْشَفُععِْنَدُٓهاَِّلِباِْذنِه۪
+ْالَْرِ
+َيْعلَُمَماَبْيَنَاْيدِ۪يهْمَوَماَخْلَفُهْمَۚوَلُي۪حيطَُ
+ِبَشْيٍءمِْنعِلْمِه۪ٓاَِّلِبَماَشآَءَوسَِعُكْرسُِّيُه
+السٰمَوِ
+ضَوَلَيُؤُدُهِحْفظُُهَمۚاَوُهَو
+اتَوْالَْرَۚ
+الْعلِيالْع۪ظيم 255
+ََُُّ
+            </arabic>
+            <transliteration>
+the Qur’an, Sura al-Baqarah, 2:255.
+Bismil-lāhir-raḥmānir-raḥīm Allahu lā ilāha illā huwal ḥayyul qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahū mā fis- samāwāti wa mā fil arḍ, man dhal-ladhī yashfa‘u ‘indahū illā biidhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum wa lā yuḥīṭūna bishay’in- min ‘ilmihi illā bimā shā’, wasi‘a kursiyyuhus- samāwāti wal arḍ, wa lā ya‘ūduhū ḥifẓuhumā wa huwal ‘aliyyul ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God, there is no deity except Him; the Ever-Living, the Self-Subsistent Fount of all being.
+Neither slumber overtakes Him, nor sleep.
+His is all that is in the heavens and all that is on earth.
+Who is there that could intercede before Him, unless it be by His permission? He knows all that lies open before them and all that is hidden from them, whereas they can attain to nothing of His knowledge except that which He wills [them to attain].
+His eternal throne overspreads the heavens and the earth, and their upholding wearies Him not.
+And He alone is the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite 33 times each: Recite:</notes>
+            <arabic>اناِ
+هلل
+• ُسْبَحَ
+• َالَْحْمُدِِ
+هللَاْكَبُر
+• َاُ
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+َيُمُ
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍءَقدٌ۪
+صير ❁
+َوِالَْيِهالَْمُ۪
+            </arabic>
+            <transliteration>
+• Subḥān-allah
+            </transliteration>
+            <translation>
+God is exalted (from any fault, injustice or shortcoming) • Alḥamdu lillah All praise is due to God alone • Allahu akbar God is greater (than all) Lā ilāha illal-lahu waḥdahu lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, bi yadihil khayr, wa huwa ‘alā kulli shay’in qadīr, wa ilayhil maṣīr.
+There is no deity except the One God, in whose divinity none has a share.
+His is all dominion, and to Him all praise is due.
+He grants life and deals death, and He is the Living One who dies not.
+In His hand is all the good; He has the power to will anything.
+And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>And, recite (33 times):</notes>
+            <arabic>اعلَْمَاَّنُه
+َْف
+اهلل
+َّلِالَٰهِا
+ُال
+ُِمَحَّمٌدَرُسولُا
+اهللَتَعالٰىَعلَْيِه
+ُهللَصَّلى
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, offer your personal prayers.
+Then, say once, (as it is in the Qur’anic verse in Sura Muhammad, 47:19) Fa‘lam annahu Know that there is Lā ilāha illal-lah No deity except God.
+            </transliteration>
+            <translation>
+Say: Muḥammadun rasūlul-lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+Muhammad is God’s messenger -peace and bles- sings of God, the Exalted, be upon him.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+النِبِّىَيآَاُّيَها
+وملٰٓئِكََتُهُيَصُّلَ
+ونَعلَىَّ
+اَِّناهللََ
+يما
+اَّلذَ۪
+ينٰاَمُنواَصُّلواَعلَْيِهَوَسّلُِمواَتْسلً۪
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm İnnal-lāha wa malā’ikatahū yuṣallūna ‘alan- nabiy, yā ayyuhal ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God and His angels send blessings on the Prophet.
+O you who believe! Send your blessings onto him, and salute him with all respect.
+(Qur’an, Sura al- Aḥzāb, 33:56)
+            </translation>
+        </card>
+        <card>
+            <arabic>لََّبْيَك
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Then say: Labbayk! Yes, indeed! Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثِيًرا
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+۪يراَكثً
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrān kathīrā.
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots and lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>َصِّلَوَسّلِْمَياَرِّبَعلٰىَح۪بيِبَكُمَحَّمدٍ
+ينَوَعلٰىٰالِ
+يعْاَ
+الْنِبَيآِءَوالُْمْرَسلَ۪
+َوَعلٰىَجمِ۪
+ينَوالَْحْمُدِِ
+ينٰامَ۪
+ُكٍّلَوَصْحِبُكٍّلَاْجَمعَ۪
+َرِّبالَْعالَمَ۪
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+َياَرُسولَاهللِ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+يباِ
+هلل
+َياَح۪بَ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+ينَوْحِىاِ
+هلل
+َياَامَ۪
+            </arabic>
+            <transliteration>
+Then say: Ṣalli wa sallim yā rabbi ‘alā ḥabībika muḥammadin wa ‘alā jamī‘il anbiyāi wal mursalīn wa ‘alā āli kullin wa ṣaḥbi kullin ajma‘īn, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+My Sustainer, bestow blessings and peace on your beloved Muhammad and on all of the prophets and messengers, and on all of their families and companions.
+Amen.
+All praise is due to God alone,
+            </transliteration>
+            <translation>
+the Sustainer of all the worlds.
+Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā rasūl-allah.
+Endless blessings and endless peace be upon you, O Messenger of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā ḥabīb-allah.
+Endless blessings and endless peace be upon you, O beloved of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā amīna waḥyil-lah.
+Endless blessings and endless peace be upon you, O trustee of God’s revelation!
+            </translation>
+        </card>
+        <card>
+            <arabic>ارْكَعلٰىَسِّيدَِنا
+َالّٰلُهَّمَصِّلَوَسّلِْمَوَبِ
+ُمَحَّمدٍَوَعلٰىٰالِهَ۪وَاْصَحاِبهِ۪بَعَدِدَاْوَرِ
+ارَوَقطََرِ
+اتْاالَْمطَِ
+اجاْلِبَحِ
+ْاالَْشَجِ
+ارَوَاْمَوِ
+َوْاغفِْرَلَناَوْارَحْمَناَوالْطُْفِبَناَوِبُاْسَتاِذَنا
+هللَعْنُه) َوَوالَِدْيَنا
+(رِضَياُ
+ور۪سيَ
+َسع۪يدِالُّنْ
+ينَيآِالَٰهَناِبكُِّل
+َوِبطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+الٍةِمْنَهآَاْشَهُدَاْنَٓ
+اهللَوَاْشَهُد
+لِالَٰهِاَّ
+َصَ
+الُ
+َاَّنُمَحَّمًداَرُسولُاِ
+اهللَتَعالٰىَعلَْيِه
+هللَصَّلىُ
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, say: Allahumma ṣalli wa sallim wa bārik ‘alā sayyidinā muḥammadin wa ‘alā ālihi wa aṣḥābihī bi‘adadi awrāqil ashjār, wa amwājil biḥār, wa qaṭarātil amṭār.
+Waghfir lanā warḥamnā walṭuf bina wa bi ustādhinā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa bitạlabati rasā’ilin-nūriṣ ṣādıqīn yā ilāhanā bikulli ṣalātin minhā ashhadu an lā ilāha illal-lah, wa ashhadu anna muḥammadan rasūlul- lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+            </transliteration>
+            <translation>
+O God, bestow blessings and peace on our master Muhammad and on his family and companions, to the number of the leaves on the trees, the waves of the seas and the drops of rain.
+With each of these blessings, O God, forgive our sins, have mercy on us, and be graceful to us and our teacher Said Nursi (may God be pleased with him), our parents and the truthful students of the Risale-i Nur.
+I tes- tify that there is no deity except God.
+And, I testify that Muhammad, may the Exalted God’s peace and blessings be upon him, is His messenger.
+            </translation>
+        </card>
+        <card>
+            <notes>After the prayer finishes:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+يليآَاهلل ❁
+هلل
+يبَيآَاُ
+َياَق۪رُ
+َياَجمَُ۪
+يامج۪يبيآَاهلل ❁ ياح۪بيبيآَاهلل ❁
+َََُ
+ََُُ
+هلل
+َياَرُؤُفَيآَاهللُ ❁ َياَعطُُ
+وفَيآَاُ
+يفيآَاهلل ❁
+وفيآَاهلل ❁
+َيالَ۪طَُ
+َياَمْعُرَُ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Yā Jamīlu yā Allah.
+Yā Qarību yā Allah.
+O Most Beautiful, O God.
+O Near One, O God.
+Yā Mujību yā Allah.
+Yā Ḥabību yā Allah.
+O Answerer of prayer, O God.
+O Beloved, O God.
+Yā Ra’ūfu yā Allah.
+Yā ‘Aṭūfu yā Allah.
+O Most Clement, O God.
+O Affectionate, O God.
+Yā Ma‘rūfu yā Allah.
+Yā Laṭīfu yā Allah.
+O Known, O God.
+O Subtle and Gracious One, O God.
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+هلل ❁ َياَحَّنُ
+انَيآَاُ
+يمَيآَاُ
+َياَع۪ظُ
+هلل
+هلل ❁ َياَدَّيُ
+َياَمَّنُ
+انَيآَاُ
+انَيآَاُ
+هلل
+هلل ❁ َياَاَمُ
+َياُسْبَحُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُبْرَهُ
+هلل ❁ َياُسلْطَُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُمْسَتَعُ
+هلل ❁ َياُمْحسُِنَيآَاُ
+انَيآَاُ
+            </arabic>
+            <transliteration>
+Yā ‘Aẓīmu yā Allah.
+Yā Ḥannānu yā Allah.
+O Tremendous, O God.
+O Most Kind, O God.
+Yā Mannānu yā Allah.
+Yā Dayyānu yā Allah.
+O Most Beneficent, O God.
+O Requiter (of deeds),
+            </transliteration>
+            <translation>
+O God.
+Yā Subḥānu yā Allah.
+Yā Amānu yā Allah.
+O Free of any fault, injustice or shortcoming, O God.
+O Source of security and peace, O God.
+Yā Burhānu yā Allah.
+Yā Sulṭānu yā Allah.
+O Proof, O God.
+O Sovereign, O God.
+Yā Musta‘ānu yā Allah.
+Yā Muḥsinu yā Allah.
+O One Sought for help, O God.
+O Beneficent, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>َياُمَتَعالَُيآَاهللُ ❁ َياَرْحٰمُنَيآَاهللُ
+حيميآَاهلل ❁ ياَكريميآَاهلل ❁
+ََُ۪
+َياَرَُ۪
+َياَم۪جُ
+يدَيآَاهللُ ❁ َياَفْرُدَيآَاهللُ
+وتريآَاهلل ❁ ياَاحديآَاهلل ❁
+َََُ
+َياَُِْ
+هلل
+ودَيآَاُ
+َياَصَمُدَيآَاهللُ ❁ َياَمْحُمُ
+ِقالْوعدِيآَاهلل ❁ ياعلِىيآَاهلل ❁
+َياَصادََََََُُُّْ
+            </arabic>
+            <transliteration>
+Yā Muta‘ālu yā Allah.
+Yā Raḥmānu yā Allah.
+O Exalted, O God.
+O Most Merciful, O God.
+Yā Raḥīmu yā Allah.
+Yā Karīmu yā Allah.
+O All-Compassionate, O God.
+O Most Generous,
+            </transliteration>
+            <translation>
+O God.
+Yā Majīdu yā Allah.
+Yā Fardu yā Allah.
+O Glorious, O God.
+O Unique, O God.
+Yā Witru yā Allah.
+Yā Aḥadu yā Allah.
+O Single, O God.
+O Only One, O God.
+Yā Ṣamadu yā Allah.
+Yā Maḥmūdu yā Allah.
+O You on whom everything depends, O God.
+O Praised, O God.
+Yā Ṣādiqal wa‘di yā Allah.
+Yā ‘Aliyyu yā Allah.
+O True to His promise, O God.
+O Highest, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+َياَغنُِّيَيآَاهللُ ❁ َياَش۪
+افىَيآَاُ
+ياَكافىيآَاهلل ❁ يامعافىيآَاهلل ❁
+َََُ۪
+اقىَيآَاهللُ ❁ َياَه۪
+َياَب۪
+ادىَيآَاهللُ
+ياَقادِريآَاهلل ❁ ياساتِريآَاهلل ❁
+َََُ
+ياَقهاريآَاهلل ❁
+هلل
+ارَيآَاُ
+َََُّ
+َياَجَّبُ
+غفاريآَاهلل ❁ يافتاحيآَاهلل ❁
+ََََُّ
+َياَََُّ
+            </arabic>
+            <transliteration>
+Yā Ghaniyyu yā Allah.
+Yā Shāfī yā Allah.
+O Possessor of Riches, O God.
+O Healer, O God.
+Yā Kāfī yā Allah.
+Yā Mu‘āfī yā Allah.
+O All-Sufficing, O God.
+O Bestower of well-being,
+            </transliteration>
+            <translation>
+O God.
+Yā Bāqī yā Allah.
+Yā Hādī yā Allah.
+O Eternal, O God.
+O Guide, O God.
+Yā Qādiru yā Allah.
+Yā Sātiru yā Allah.
+O Powerful, O God.
+O Concealer (of faults), O God.
+Yā Qahhāru yā Allah.
+Yā Jabbāru yā Allah.
+O Overwhelming Subduer, O God.
+O Omnipotent Compeller, O God.
+Yā Ghaffāru yā Allah.
+Yā Fattāḥu yā Allah.
+O Most Forgiving, O God.
+O Opener, O God
+            </translation>
+        </card>
+        <card>
+            <arabic>السَمَوِ
+اللِ
+ضَياَذاالَْجَ
+اتَوْالَْرِ
+َياَرَّبَّ
+ُكِبَحِّقٰهذِِهْالَْسَمآِء
+َوْالِْكَرِام ❁ َاْسَئلَ
+ُكّلَِهآَاْنُتَصّلَِيَعلٰيَسِّيدَِناُمَحَّمدٍَوَعلٰي
+ٰالُِمَحَّمدٍَوْارَحْمُمَحَّمًداَكَماَصَّلْيَتَو
+ارْكَتَوَرِحْمَتَوَتَرَّحْمَتَعلٰي
+َسَّلْمَتَوَبَ
+ينَرَّبَنآ
+يمفِيالَْعالَمَ۪
+يمَوَعلٰيٰالِاِْبَراهَ۪
+اِْبٰراهَ۪
+يدَم۪جٌ
+ِاَّنَكَحمٌ۪
+ينَوالَْحْمُدِِ
+الرِ
+ِبَرْحَمتَ
+احمَ۪
+ِكَيآَاْرَحَمَّ
+العالَمَ۪
+َرِّبَ
+            </arabic>
+            <transliteration>
+Open up hands for the following prayer: Ya Rabbassamawāti wa’l arḍi, ya dhal jalāli wa’l ikrām.
+As-a’luka bi-haqqi hadhihi al-asmāi kulliha an tuṣalliya ‘alā sayyidina Muḥammadin wa ‘alā āli Muḥammadin warḥam Muḥammadan kamā sallayta wa sallamta wa bārakta wa raḥimta wa tarraḥḥamta ‘alā Ibrāhīma wa ‘alā āli Ibrāhima fi’l ‘ālamīn.
+Rabbanā innaka ḥamīdun majīdun, biraḥmatika yā arḥamarrāḥimīn.
+Walḥamdulillahi rabb’il ‘ālamīn.
+Oh Sustainer of the heavens and the earth.
+O You full of majesty and generosity.
+I request from you for the sake of all these beautiful names- may You send blessings on our master Muhammad and his family, and bestow mercy onto Muhammad, as You have bestowed blessings, peace, and mercy on Ab- raham and the family of Abraham.
+O our Sustainer, You are the Eternally Praised and Glorious One.
+We ask your mercy, the Most Merciful of the merciful.
+            </transliteration>
+            <translation>
+All praise is due to the Sustainer of all the words.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following passage from the Qur’an, Sura</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+الرْءَياِبالَْحّقَِۚلَتْدُخلَُّن
+َلَقْدَصَدَقُ
+اهللَرُسولَُهُّ
+اهللٰاِمنَۙ
+الَْمْسِجَدالَْحَرَاماِْنَشآَءُ
+۪ينُمَحّلِقَ۪
+ونَفَعلَِمَمالَْم
+ُرُؤَسكُْمَوُمَقِّص۪رينََۙلَتَخاُفَۜ
+ِكَفْتًحاَق۪رًيبا
+َتْعلَُمواَفَجَعَلمِْنُدونِٰذلَ
+۝ُهَواَّلذ۪ٓيَاْرَسَلَرُسولَُهِبالُْهٰدىَودِ۪
+ينُكّلِهَ۪ۜوَكٰفىِباِ
+هلل
+الدِ
+الَْحِّقلُِيظِْهَرُهَعلَىّ۪
+ش۪هيداۜ 28
+            </arabic>
+            <transliteration>
+al Fatḥ, 48:27-29.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, Most Com- passionate.
+(27) Indeed, God has shown the truth in His Messenger’s true vision: most certainly shall you enter the Inviolable House of Worship, if God so wills, in full security, with your heads shaved or your hair cut short, without any fear: for He has [always] known that which you yourselves could not know.
+And He has ordained [for you], besides this, a victory soon to come.
+(28) He it is who has sent forth His Messenger with the [task of spreading] guidance and the religion of truth, to the end that He makes it prevail over every [false] religion; and none can bear witness [to the truth] as God does.
+            </translation>
+        </card>
+        <card>
+            <arabic>ُمَحَّمٌدَرُسولُاِ
+ينَمَعُٓهَاشَِّدآُءَعلَى
+هللَۜواَّلذَ۪
+يهْمُرَّكًعاُسَّجًدا
+الْكَُّفِ
+ارُرَحَمآُءَبْيَنُهْمَتٰرُ
+ونَفْضًلمَِناِ
+اهْمف۪ي
+َيْبَتُغَ
+يمُ
+هللَوِرْضَواًنا۪ۘسَ
+ِكَمَثلُُهْمفِي
+السُجوِۜدٰذلَ
+ُوُجوهِِهْممِْنَاَثِرُّ
+الْن۪جِ۠ۛ
+التْوٰريِۚۛةَوَمَثلُُهْمفِيِْ
+يلَكَزْرٍعَاْخَرَج
+اسَتٰوىَعلٰىُسوقِه۪
+اسَتْغلََظَفْ
+َشطْـَئُهَفٰاَزَرُهَفْ
+اهلل
+اعلَِيغَ۪
+ُيْعِجُبالُّزَّرَ
+ارَۜوَعَدُ
+يظِبِهُمالْكَُّفَ
+الصالَِحِ
+اتِمْنُهْمَمْغفَِرًة
+اَّلذَ۪
+ينٰاَمُنواَوَعمِلُواَّ
+وَاجراع۪ظيما 29
+ًًََْ
+            </arabic>
+            <transliteration>
+(29) Muhammad is God’s Messenger; and those who are [truly] with him are firm and unyielding towards all deniers of the truth, [yet] full of mercy towards one another.
+You can see them bowing down, prostrating themselves [in prayer], seeking favor with God and [His] goodly acceptance: their marks are on their faces, traced by prostration.
+This is their parable in the Torah as well as their parable in the Gospel: [they are] like a seed that brings forth its shoot, and then He strengthens it, so that it grows stout, and [in the end] stands firm upon its stem, delighting the sowers.
+[Thus will God cause the believers to grow in strength,] so that through them He might confound the deniers of the truth.
+[But] unto such of them as may [yet] attain to faith and do righteous deeds, God has promised forgiveness and a reward supreme.
+            </transliteration>
+            <translation>
+            </translation>
         </card>
     </set>
 
-    <set id="set3" name="Set 3: Surah Al-Mulk">
+    <set id="asr" name="Asr – Afternoon Prayer">
         <card>
-            <notes>Sunnah before sleeping</notes>
-            <arabic>تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ</arabic>
-            <transliteration>Tabārakal-laḏī biyadihil-mulk</transliteration>
-            <translation>Blessed is He in whose hand is dominion.</translation>
+            <notes>After the prayer finishes, open up your hands in</notes>
+            <arabic>ارْكَت
+السَ
+السَ
+الُمَتَبَ
+الُمَوِمْنَكَّ
+َالّٰلُهَّمَاْنَتَّ
+ِكرام ❁
+َياَذاالَْجَ
+اللَِوْاالَِْ
+            </arabic>
+            <transliteration>
+prayer, and say: Allahumma antas-salām, wa minkas-salām, tabārakta yā dhal jalāli wal ikrām.
+            </transliteration>
+            <translation>
+O God You are Peace (the Source of Peace and Safety), and from You is peace, Blessed are You, O the One full of majesty and generosity.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+َسِّيدَِناُمَحَّمدٍَصَ
+الًةُتْن۪جيَناِبَهامِْنَجمِ۪
+ْاالَْهَوالَِوْاالَٰفِ
+اتَوَتْق۪ضىَلَناِبَهآَجمَ۪
+اجِ
+السِّيَئِ
+الَْحَ
+اتَوُتطَِّهُرَناِبَهامِْنَجمِ۪
+يعَّ
+الدَرَجِ
+اتَوُتَبّلُِغَنا
+َوَتْرَفُعَناِبَهاعِْنَدكََاْعلَىَّ
+يعالَْخْيَرِ
+ِبَهاَاْقٰصىالَْغَايِ
+اتمِْنَجمِ۪
+فِىالَْحَياِةَوَبْعَدالَْمَمِ
+اتٰامَ۪
+ينَياُم۪جَ
+لربالْعالَم۪ين ❁
+الدَعَوِ
+اتَوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+Continue to pray saying: Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad, ṣalātan tunjīnā bihā min jamī‘il ahwāli wal āfāt, wa taqḍī lanā bihā jamī‘al ḥājāt, wa tuṭahhirunā bihā min jamī‘is- sayyi’āt, wa tarfa‘una bihā ‘indaka a‘lad-darajāt, wa tuballighunā bihā aqṣal ghāyāt, min jamī‘il khayrāti fil ḥayāti wa ba‘dal mamāt, āmīn yā mujībad-da‘awāt, wal ḥamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+O God, shower blessings on our master Muham- mad and on his family, such blessings by means of which You may relieve us of all anxieties and calamities; You may satisfy all our needs; You may clean us of all evils; You may raise us to the hig- hest positions in Your presence; and by means of which You may lead us to the utmost limit of our aspirations in whatever is best in this life and after death.
+Amen, O Answerer of Prayers.
+All praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>هللَوالَْحْمُدِِ
+اناِ
+اهلل
+لَوَ
+الِالَٰهِاَّ
+ُسْبَحَ
+اهللَوُ
+الُ
+َاْكَبُرَوَلَحْولََوَلُقَّوَةاَِّلِباِ
+هللالَْعلِِّى
+الْع۪ظيم❁
+            </arabic>
+            <transliteration>
+Subḥān-allahi wal ḥamdu lillahi wa lā ilāha illal- lahu wal-lahu akbar, wa lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+            </transliteration>
+            <translation>
+Limitless in His glory is God.
+All praise is due to God alone, there is no deity except God, and God is greater than all.
+There is no power nor strength ex- cept with God, the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite āyat al-kursī (“verse of the throne”) from</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَٓ
+ومَلَتْأُخذُُه
+لِالَٰهاَِّلُهَۚوَالَْحُّياْلَقُّيُۚ
+َاُ
+السٰمَوِ
+اتَوَمافِي
+سَِنٌةَوَلَنْوٌم
+ضطَمْنَذااَّلذ۪يَيْشَفُععِْنَدُٓهاَِّلِباِْذنِه۪
+ْالَْرِ
+َيْعلَُمَماَبْيَنَاْيدِ۪يهْمَوَماَخْلَفُهْمَۚوَلُي۪حيطَُ
+ِبَشْيٍءمِْنعِلْمِه۪ٓاَِّلِبَماَشآَءَوسَِعُكْرسُِّيُه
+السٰمَوِ
+ضَوَلَيُؤُدُهِحْفظُُهَمۚاَوُهَو
+اتَوْالَْرَۚ
+الْعلِيالْع۪ظيم 255
+ََُُّ
+            </arabic>
+            <transliteration>
+the Qur’an, Sura al-Baqarah, 2:255.
+Bismil-lāhir-raḥmānir-raḥīm Allahu lā ilāha illā huwal ḥayyul qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahū mā fis- samāwāti wa mā fil arḍ, man dhal-ladhī yashfa‘u ‘indahū illā biidhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum wa lā yuḥīṭūna bishay’in- min ‘ilmihi illā bimā shā’, wasi‘a kursiyyuhus- samāwāti wal arḍ, wa lā ya‘ūduhū ḥifẓuhumā wa huwal ‘aliyyul ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God, there is no deity except Him; the Ever-Living, the Self-Subsistent Fount of all being.
+Neither slumber overtakes Him, nor sleep.
+His is all that is in the heavens and all that is on earth.
+Who is there that could intercede before Him, unless it be by His permission? He knows all that lies open before them and all that is hidden from them, whereas they can attain to nothing of His knowledge except that which He wills [them to attain].
+His eternal throne overspreads the heavens and the earth, and their upholding wearies Him not.
+And He alone is the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite 33 times each: Recite:</notes>
+            <arabic>اناِ
+هلل
+• ُسْبَحَ
+• َالَْحْمُدِِ
+• َاهللَُاْكَبُر
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+َيُمُ
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍءَقدٌ۪
+صير ❁
+َوِالَْيِهالَْمُ۪
+            </arabic>
+            <transliteration>
+• Subḥān-allah
+            </transliteration>
+            <translation>
+God is exalted (from any fault, injustice or shortcoming) • Alḥamdu lillah All praise is due to God alone • Allahu akbar God is greater (than all) Lā ilāha illal-lahu waḥdahu lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, bi yadihil khayr, wa huwa ‘alā kulli shay’in qadīr, wa ilayhil maṣīr.
+There is no deity except the One God, in whose divinity none has a share.
+His is all dominion, and to Him all praise is due.
+He grants life and deals death, and He is the Living One who dies not.
+In His hand is all the good; He has the power to will anything.
+And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>And, recite (33 times):</notes>
+            <arabic>اعلَْمَاَّنُه
+َْف
+اهلل
+َّلِالَٰهِا
+ُال
+ُِمَحَّمٌدَرُسولُا
+اهللَتَعالٰىَعلَْيِه
+ُهللَصَّلى
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, offer your personal prayers.
+Then, say once, (as it is in the Qur’anic verse in Sura Muhammad, 47:19) Fa‘lam annahu Know that there is Lā ilāha illal-lah No deity except God.
+            </transliteration>
+            <translation>
+Say: Muḥammadun rasūlul-lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+Muhammad is God’s messenger -peace and bles- sings of God, the Exalted, be upon him.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+النِبِّىَيآَاُّيَها
+وملٰٓئِكََتُهُيَصُّلَ
+ونَعلَىَّ
+اَِّناهللََ
+يما
+اَّلذَ۪
+ينٰاَمُنواَصُّلواَعلَْيِهَوَسّلُِمواَتْسلً۪
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm İnnal-lāha wa malā’ikatahū yuṣallūna ‘alan- nabiy, yā ayyuhal ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God and His angels send blessings on the Prophet.
+O you who believe! Send your blessings onto him, and salute him with all respect.
+(Qur’an, Sura al- Aḥzāb, 33:56)
+            </translation>
+        </card>
+        <card>
+            <arabic>لََّبْيَك
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Then say: Labbayk! Yes, indeed! Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثِيًرا
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+۪يراَكثً
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrān kathīrā.
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots and lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>َصِّلَوَسّلِْمَياَرِّبَعلٰىَح۪بيِبَكُمَحَّمدٍ
+ينَوَعلٰىٰالِ
+يعْاَ
+الْنِبَيآِءَوالُْمْرَسلَ۪
+َوَعلٰىَجمِ۪
+ينَوالَْحْمُدِِ
+ينٰامَ۪
+ُكٍّلَوَصْحِبُكٍّلَاْجَمعَ۪
+َرِّبالَْعالَمَ۪
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+َياَرُسولَاِ
+هلل
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+يباِ
+هلل
+َياَح۪بَ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+ينَوْحِىاِ
+هلل
+َياَامَ۪
+            </arabic>
+            <transliteration>
+Then say: Ṣalli wa sallim yā rabbi ‘alā ḥabībika muḥammadin wa ‘alā jamī‘il anbiyāi wal mursalīn wa ‘alā āli kullin wa ṣaḥbi kullin ajma‘īn, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+My Sustainer, bestow blessings and peace on your beloved Muhammad and on all of the prophets and messengers, and on all of their families and companions.
+Amen.
+All praise is due to God alone,
+            </transliteration>
+            <translation>
+the Sustainer of all the worlds.
+Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā rasūl-allah.
+Endless blessings and endless peace be upon you, O Messenger of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā ḥabīb-allah.
+Endless blessings and endless peace be upon you, O beloved of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā amīna waḥyil-lah.
+Endless blessings and endless peace be upon you, O trustee of God’s revelation!
+            </translation>
+        </card>
+        <card>
+            <arabic>ارْكَعلٰىَسِّيدَِنا
+َالّٰلُهَّمَصِّلَوَسّلِْمَوَبِ
+ُمَحَّمدٍَوَعلٰىٰالِهَ۪وَاْصَحاِبهِ۪بَعَدِدَاْوَرِ
+ارَوَقطََرِ
+اتْاالَْمطَِ
+اجاْلِبَحِ
+ْاالَْشَجِ
+ارَوَاْمَوِ
+َوْاغفِْرَلَناَوْارَحْمَناَوالْطُْفِبَناَوِبُاْسَتاِذَنا
+هللَعْنُه) َوَوالَِدْيَنا
+(رِضَياُ
+ور۪سيَ
+َسع۪يدِالُّنْ
+ينَيآِالَٰهَناِبكُِّل
+َوِبطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+الٍةِمْنَهآَاْشَهُدَاْنَٓ
+اهللَوَاْشَهُد
+لِالَٰهِاَّ
+َصَ
+الُ
+َاَّنُمَحَّمًداَرُسولُاِ
+اهللَتَعالٰىَعلَْيِه
+هللَصَّلىُ
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, say: Allahumma ṣalli wa sallim wa bārik ‘alā sayyidinā muḥammadin wa ‘alā ālihi wa aṣḥābihī bi‘adadi awrāqil ashjār, wa amwājil biḥār, wa qaṭarātil amṭār.
+Waghfir lanā warḥamnā walṭuf bina wa bi ustādhinā sa‘īdin-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa bitạlabati rasā’ilin-nūriṣ ṣādıqīn yā ilāhanā bikulli ṣalātin minhā ashhadu an lā ilāha illal-lah, wa ashhadu anna muḥammadan rasūlul- lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+            </transliteration>
+            <translation>
+O God, bestow blessings and peace on our master Muhammad and on his family and companions, to the number of the leaves on the trees, the waves of the seas and the drops of rain.
+With each of these blessings, O God, forgive our sins, have mercy on us, and be graceful to us and our teacher Said Nursi (may God be pleased with him), our parents and the truthful students of the Risale-i Nur.
+I tes- tify that there is no deity except God.
+And, I testify that Muhammad, may the Exalted God’s peace and blessings be upon him, is His messenger.
+            </translation>
+        </card>
+        <card>
+            <notes>Now, recite the following invocation of Beautiful</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَتَعالَْيَتَياَرْحٰمُنَاِجْرَنا
+ُسْبَحاَنَكَيآَاُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+يمَتَعالَْيَتَياَك۪رُ
+ُسْبَحاَنَكَياَر۪حُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+ُسْبَحاَنَكَياَحمُ۪
+يدَتَعالَْيَتَياَح۪كُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Names of God: Bismil-lāhir-raḥmānir-raḥīm
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate Subḥānaka yā Allah, ta‘ālayta yā Raḥmān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O God! You are the exalted one, O Most Mer- ciful! Forgive us and protect us from the fire, O Source of All Mercy! Subḥānaka yā Raḥīm, ta‘ālayta yā Karīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Merciful! You are the exalted one, O Most Generous! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥamīd, ta‘ālayta yā Ḥakīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Eternally Praised! You are the exalted one, O All-Wise! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </translation>
+        </card>
+        <card>
+            <arabic>ِكَاِجْرَنا
+يدَتَعالَْيَتَياَملُ
+ُسْبَحاَنَكَياَم۪جُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+الُمَاِجْرَنا
+وسَتَعالَْيَتَياَسَ
+ُسْبَحاَنَكَياُقُّدُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياُمْؤمُِنَتَعالَْيَتَياُمَهْيمُِنَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارَاِجْرَنا
+ُسْبَحاَنَكَياَع۪زُيزَتَعالَْيَتَياَجَّبُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Majīd, ta‘ālayta yā Malik, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Glorius One! You are the exalted one, O Ultimate Sovereign! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Quddūs, ta‘ālayta yā Salām, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Holy! You are the exalted one, O Peace! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Mu’min, ta‘ālayta yā Muhaymin, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Giver of Faith! You are the exalted one, O Guardian! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Azīz, ta‘ālayta yā Jabbār, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Almighty! You are the exalted one, O Omni- potent Compeller! Forgive us and protect us from the fire.Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياُمَتكَِّبُرَتَعالَْيَتَياَخالُِقَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَيآَاَّولَُتَعالَْيَتَيآٰاِخُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياظَاهُِرَتَعالَْيَتَياَباطُِنَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارُئَتَعالَْيَتَياُمَصِّوُرَاِجْرَنا
+ُسْبَحاَنَكَياَبِ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Mutakabbir, ta‘ālayta yā Khāliq, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Possessor of all greatness! You are the exalted one, O Creator! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Awwal, ta‘ālayta yā Ākhir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fa- ult, O First! You are the exalted one, O Last! Forgive us and protect us from the fire.
+Source of All Mercy! Subḥānaka yā Ẓāhir, ta‘ālayta yā Bāṭin, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Manifest One! You are the exalted one, O Hidden One! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Bāri’, ta‘ālayta yā Muṣawwir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Maker! You are the exalted one, O Shaper (of all forms and appearances)! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ابَاِجْرَنا
+ابَتَعالَْيَتَياَوَّهُ
+ُسْبَحاَنَكَياَتَّوُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَباعُِثَتَعالَْيَتَياَوِارُثَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+يمَتَعالَْيَتَياُمقُ۪
+ُسْبَحاَنَكَياَقدُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Tawwāb, ta‘ālayta yā Wahhāb, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Accepter of Repentance! You are the exal- ted one, O the Giver of all gifts! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Bā‘ith, ta‘ālayta yā Wārith, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O You who resurrect (from sleep, ignorance, and death) You are the exalted one, O Inheritor who remains after all else will have passed away! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Qadīm, ta‘ālayta yā Muqīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Pre-eternal who precedes all! You are the exalted one, O Ever-lasting One! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياَفْرُدَتَعالَْيَتَياِوْتُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ارَاِجْرَنا
+ورَتَعالَْيَتَياَسَّتُ
+ُسْبَحاَنَكَياُنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يلَاِجْرَنا
+يلَتَعالَْيَتَياَجمُ۪
+ُسْبَحاَنَكَياَجلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَقاهُِرَتَعالَْيَتَياَقادُِرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Fard, ta‘ālayta yā Witr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Unique One! You are the exalted one, O Single! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Nūr, ta‘ālayta yā Sattār, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Light! You are the exalted one, O Conce- aler, who covers, hides faults, provides shelter! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Jalīl, ta‘ālayta yā Jamīl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Majestic One! You are the exalted one, O Most Beautiful! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Qāhir, ta‘ālayta yā Qādir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O You who alone holds sway! You are the exalted one, O All-Powerful! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يكَتَعالَْيَتَياُمْقَتدُِرَاِجْرَنا
+ُسْبَحاَنَكَياَملُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+الُمَاِجْرَنا
+يمَتَعالَْيَتَياَعَّ
+ُسْبَحاَنَكَياَعلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ورَاِجْرَنا
+يمَتَعالَْيَتَياَغُفُ
+ُسْبَحاَنَكَياَع۪ظُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ودَاِجْرَنا
+يمَتَعالَْيَتَياَوُدُ
+ُسْبَحاَنَكَياَحلُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Malīk, ta‘ālayta yā Muqtadir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O the Sovereign! You are the exalted one, O You who determines all things! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Alīm, ta‘ālayta yā ‘Allām, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Source of all Knowledge! You are the exal- ted one, O You who alone fully knows all things! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Aẓīm, ta‘ālayta yā Ghafūr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Tremendous! You are the exalted one, O Much Forgiving! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥalīm, ta‘ālayta yā Wadūd, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Forbearing! You are the exalted one, O All-Embracing in His love! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يدَتَعالَْيَتَياَشاهُِدَاِجْرَنا
+ُسْبَحاَنَكَياَش۪هُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَك۪بُيرَتَعالَْيَتَياُمَتَعالَُاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يفَاِجْرَنا
+ورَتَعالَْيَتَيالَ۪طُ
+ُسْبَحاَنَكَياُنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يلَاِجْرَنا
+يعَتَعالَْيَتَياَكفُ۪
+ُسْبَحاَنَكَياَسمُ۪
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Shahīd, ta‘ālayta yā Shāhid, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Witness! You are the exalted one, O Tes- timony Who witnesses all! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Kabīr, ta‘ālayta yā Muta‘āl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Great One! You are the exalted one, O Exalted! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Nūr, ta‘ālayta yā Laṭīf, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Light! You are the exalted one, O Gracious One! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Samī‘, ta‘ālayta yā Kafīl, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O All-Hearing! You are the exalted one, O Guarantor! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>يبَتَعالَْيَتَياَب۪صُيرَاِجْرَنا
+ُسْبَحاَنَكَياَق۪رُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ينَاِجْرَنا
+ُسْبَحاَنَكَياَحُّقَتَعالَْيَتَياُم۪بُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+يمَاِجْرَنا
+ُسْبَحاَنَكَياَرُٔوُفَتَعالَْيَتَياَر۪حُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياطَاهُِرَتَعالَْيَتَياُمطَِّهُرَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Qarīb, ta‘ālayta yā Baṣīr, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Near One! You are the exalted one, O All- Seer! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥaqq, ta‘ālayta yā Mubīn, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Ultimate Truth! You are the exalted one, O Manifest and manifesting! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ra’ūf, ta‘ālayta yā Raḥīm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Clement! You are the exalted one, O Most Merciful! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ṭāhir, ta‘ālayta yā Muṭahhir, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Pure One! You are the exalted one, O You Who purifies! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَياُمَجِّمُلَتَعالَْيَتَياُمَفِّضُلَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياُمظِْهُرَتَعالَْيَتَياُمْنعُِمَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+انَاِجْرَنا
+انَتَعالَْيَتَياُسلْطَُ
+ُسْبَحاَنَكَياَدَّيُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+انَاِجْرَنا
+ُسْبَحاَنَكَياَحَّنُ
+انَتَعالَْيَتَياَمَّنُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Mujammil, ta‘ālayta yā Mufaḍḍil, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Beautifier! You are the exalted one, O Bes- tower of favors and ranks! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Muẓhir, ta‘ālayta yā Mun‘im, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Manifester! You are the exalted one, O Giver of blessings! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Dayyān, ta‘ālayta yā Sulṭān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Requiter of deeds! You are the exalted one, O True Sovereign! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥannān, ta‘ālayta yā Mannān, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Most Kind! You are the exalted one, O Most Beneficent! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ُسْبَحاَنَكَيآَاَحُدَتَعالَْيَتَياَصَمُدَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ومَاِجْرَنا
+ُسْبَحاَنَكَياَحُّىَتَعالَْيَتَياَقُّيُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+ُسْبَحاَنَكَياَعْدلَُتَعالَْيَتَياَحكَُمَاِجْرَنا
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+وسَاِجْرَنا
+ُسْبَحاَنَكَياَفْرُدَتَعالَْيَتَياُقُّدُ
+ارِبَعْفِوكََياَرْحٰمُن
+النِ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Subḥānaka yā Aḥad, ta‘ālayta yā Ṣamad, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Only One! You are the exalted one, O You onto whom everything depends! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Ḥayy, ta‘ālayta yā Qayyūm, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Ever-Living! You are the exalted one, O Self-Subsistent Fount of All Being! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā ‘Adl, ta‘ālayta yā Ḥakam, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Just! You are the exalted one, O Judge! Forgive us and protect us from the fire.
+O Source of All Mercy! Subḥānaka yā Fard, ta‘ālayta yā Quddūs, ajirnā minan-nār, bi‘afwika yā raḥmān.
+You are free from any shortcoming, injustice and fault, O Unique! You are the exalted one, O Holy! Forgive us and protect us from the fire.
+O Source of All Mercy!
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <notes>Open up your hands for the following du‘ā:</notes>
+            <arabic>ُسْبَحاَنَكٰاهًِّياَشراهًِّياَتَعالَْيَتَٓ
+الَاْنَت
+لِالَٰهِاَّ
+(رِضَي
+َاِجْرَناَوَاِجْرُاْسَتاَذَناَسعَ۪
+ور۪سيَ
+يدالُّنْ
+اهللَعْنُه) َوَوالَِدْيَناَواِْخَواَنَناَوَاَخَواتِنَاَو
+ورَوُرَفَقآَئَناَوَاْقِرَبآَءَناَو
+طَلََبَةَرَسآئِِلالُّنِ
+َاْحَبَابَناالُْمْخلِ۪صَ
+            </arabic>
+            <transliteration>
+Subḥānaka āhiyyan sharāhiyyan ta‘ālayta lā ilāha illa anta ajirnā wa ajir ustādhanā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa ikhwā- nanā wa akhawātinā wa ṭalabata rasā’ilin-nūri wa rufaqā’anā wa aqribā’anā wa aḥbābanal mukhliṣīna...
+You are free from any fault, injustice or shortco- ming, You are Self-Sufficient and Transcendent,3 You are the exalted one, there is no deity except You.
+Protect us and protect our teacher, our pa- rents, our brothers and sisters, the students of the Risale-i Nur, our companions, our relatives, our faithful friends who devote themselves unto God alone… of Prophet Moses (peace be upon him) and to the Hebrew phrase ahyah-ashar-ahyah.
+That is, when God spoke to him directly at the burning bush in the Valley of Tuwa, God de- scribed Himself as ahyah-ashar-ahyah, meaning “I am what I am.” It denotes that God is self-sufficient and transcendent.
+In the Qur’an, God also describes Himself to Prophet Moses as inni ana allahu rabbu al-‘alamin, i.e.
+“I even, I am God,
+            </transliteration>
+            <translation>
+the Sustainer of all worlds.” (Sura al Qasas, 28:30)
+            </translation>
+        </card>
+        <card>
+            <arabic>احَفظَْنامِْنَشِّر
+النِ
+مَِنَّ
+ارَومِْنُكِّلَنارٍَوْ
+الشْيطَانَِومِْنَشِّرالِْجِّنَوْاِ
+الْنَسانِ
+سَوَّ
+النْفِ
+الالِ
+َتَوْاِ
+اللَْحاِد
+الضَ
+َومِْنَشِّراْلِبْدَعِةَوَّ
+َوُّ
+الطْغَيانِ
+            </arabic>
+            <transliteration>
+Turn hands downward: minan-nār wa min kulli nār, waḥ-faẓnā min sharrin-nafsi wash-shayṭān, wa min sharril jinni wal insān, wa min sharril bid‘ati waḍ-ḍalālāti wal ilḥādi waṭ-ṭughyān… from fire and from all fires.
+Guard us from the evils of the ego and the Satan, from the evils the jinns and the humans, and from the evils of going astray, deviating and tyranny.
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>ارِبَرْحَمتَ
+ِبَعْفِوكََياُم۪جُيرِبَفْضلَ
+ِكَياَغَّفُ
+الرِ
+احمَ۪
+َياَاْرَحَمَّ
+اعِةَنِبِّيَك
+َالّٰلُهَّمَاْدِخْلَناالَْجَّنَةَمَعْاالَْبَرِارِبَشَفَ
+ينَوالَْحْمُدِِ
+الُْمْخَتِ
+لَرِّبالَْعالَمَ۪
+ارٰامَ۪
+            </arabic>
+            <transliteration>
+Turn your hands upward again: bi‘afwika yā mujīr, bifaḍlika yā ghaffār, biraḥmatika yā arḥamar-rāḥimīn.
+Allahumma adkhilnal jannata ma‘al abrār, bishafā‘ati nabiyyikal mukhtār, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+We seek Your forgiveness O You who grant refuge, we seek Your favor and blessing O Most Forgiving, we seek Your mercy O Most Merciful.
+O God, admit us into Paradise with the truly virtuous, by the ple- ading of Your chosen prophet.
+Amen, and all praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+َعَّمَيَتَسآَءلَۚ
+ُون
+۝َعِنَّ
+النَبِاالَْع۪ظِۙ
+َاَّلذ۪يُهْمف۪يِهُمْخَتِلُفَۜ
+۝َكَّلَسَيْعلَُمونَۙ
+۝َالَْمَنْجَعِل
+۝ُثَّمَكَّلَسَيْعلَُمَ
+ضمَِهًادۙا
+۝َوالِْجَبالََاْوَتًاداۖ
+ْالَْرَ
+۝َوَجَعْلَناَنْوَمكُْم
+اجۙا
+َوَخلَْقَنُ
+اكْمَاْزَوً
+للِباسۙا 10
+سباًتۙا 9
+۝َوَجَعْلَنا
+۝َوَجَعْلَناالَّْيًََ
+اشاۖ 11
+۝َوَبَنْيَناَفْوَقكُْمَسْبًعاشَِدًادۙا
+ارَمَعً
+النَهَ
+            </arabic>
+            <transliteration>
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, Most Com- passionate.
+(1) About what do they [most often] ask one anot- her? (2) About the awesome tiding [of resurrection], (3) On which they [so utterly] disagree.
+(4) Nay, but in time they will come to understand [it]! (5) And once again: Nay, but in time they will come to understand! (6) Have we not made the earth a resting-place [for you], (7) and the mountains [its] pegs? (8) And We have created you in pairs; (9) and We have made your sleep [a symbol of] death (10) and made the night [its] cloak (11) and made the day [a symbol of] life.
+(12) And We have built above you seven firmaments,
+            </translation>
+        </card>
+        <card>
+            <arabic>۝َوَاْنَزْلَنامَِن
+اجاۖ
+اجاَوَّهً
+َوَجَعْلَناسَِرً
+الُْمْعِصَرِ
+۝ِلُنْخِرَجِبه۪
+اجۙا
+اتَمآًءَثَّجً
+اتَاْلَفاًفاۜ 16
+حباوَنباًتۙا 15
+۝َوَجَّنٍ
+۝اَِّنَيْوَم
+ًَََّ
+انم۪يَقاًتۙا 17
+الصِ
+اْلَفْصِلَكَ
+۝َيْوَمُيْنَفُخفِيُّ
+ونَاْفواجۙا 18
+السَمآُءَفكَاَنْت
+َفَتْأُتًََ
+َوُفتَِحِتَّ
+َابوابۙا 19
+۝َوُسِّيَرِتالِْجَبالَُفكَاَنْتَسَرًاباۜ
+ًَْ
+ِنجهنمَكاَنتمِرصادۙا 21
+ًَْْ
+اَََََّّ
+            </arabic>
+            <transliteration>
+(13) and have placed [there in the sun,] a lamp full of blazing splendor.
+(14) And from the wind-driven clouds We send down waters pouring in abundance, (15) so that We might bring forth thereby grain, and herbs, (16) and gardens dense with follage.
+(17) Verily, the Day of Distinction [between the true and the false] has indeed its appointed time: (18) the Day when the trumpet [of resurrection] is sounded and you all come forward in multitudes; (19) and when the skies are opened and become [as wide-flung] gates; (20) and when the mountains are made to vanish as if they had been a mirage.
+(21) [On that Day,] verily, hell will lie in wait [for those who deny the truth] –
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>۪ينفَ۪يهآَاْحَقًابۚا
+ينَمٰاًبۙا
+۝َلِبثَ
+ِللطَّاغَ۪
+شرابۙا 24
+۝َلَيذُوُقَ
+ونفَ۪يهاَبْرًداَوَلًََ
+وَفاًقا 26
+غساًقۙا 25
+۝َجَزآًءِ
+اَِّلَحمً۪
+يماَوََّ
+حسابۙا 27
+۝َوَكَّذُبوا
+ِاَّنُهْمَكاُنواَلَيْرُجَ
+ونًَِ
+ذاباۜ 28
+۝َوُكَّلَشْيٍءَاْحَصْيَنُاهكَِتًابا
+ِبٰاَياِتَناكًَِّ
+۝َفذُوُقواَفلَنَن۪زيدُكماَِّلعذَاب۟ا 30
+۝اَِّن
+۝حدآئِقوَاعنابۙا 32
+ينَمَفً
+ِللُْمَّتقَ۪
+ازۙاًَََََْ 31
+            </arabic>
+            <transliteration>
+(22) a goal for all who are wont to transgress the bounds of what is right! (23) In it shall they remain for a long time.
+(24) Neither coolness shall they taste therein nor any [thirst-quenching] drink – (25) only burning despair and ice-cold darkness: (26) a meet requital! (27) Behold, they were not expecting to be called to account, (28) having given the lie to Our signs one and all: (29) but We have placed on record every single thing [of what they did].
+(30) [And so We shall say:] “Taste, then, [the fruit of your evil doings,] for now We shall bestow on you nothing but more and more suffering!” (31) [But,] verily for the God-conscious there is supreme fulfilment in store: (32) luxuriant gardens and vinyards,
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>۝وَكْأسادِهاًقاۜ 34
+۝َل
+َوَكَواعَِبَاْتَرًابۙاًََ 33
+ذابۚا 35
+۝َجَزآًء
+َيْسَمُعَ
+ونفَ۪يهالَْغًواَوَلكًَِّ
+حسابۙا 36
+السٰمَوِ
+مِْنَرِّبَكَعطَآًءًَِ
+َرِّبَّ
+الرْحٰمِنَلَيْملِكَُ
+َوْالَْرِ
+ضَوَماَبْيَنُهَمۙاَّ
+خطَابۙا 37
+وحَوالَْملٰٓئِكَُة
+۝َيْوَمَيُقُ
+ِمْنُهًِ
+الرُ
+ومُّ
+الرْحٰمُن
+َصًّفاَۜلَيَتكََّلُمَ
+وناَِّلَمْنَاذَِنلَُهَّ
+وَقالَصوابا 38
+قَفَمْن
+ِكالَْيْوُمالَْحُّۚ
+۝ٰذلَ
+ًََ
+خذَِالٰىرِبه۪مٰابا 39
+اكْم
+۝ِاَّنآَاْنذَْرَنُ
+َشآَءاَّتَ
+ًََّ
+َعذًَاباَق۪رًيبۚاَيْوَمَيْنظُُرالَْمْرُءَماَقَّدَمْتَيَدُاه
+ويُقولُالْكَافِريالَيتن۪يُكنتُترابا 40
+ََُْ
+ًَُْ
+            </arabic>
+            <transliteration>
+(33) and splendid companions well matched, (34) and a cup [of happiness] overflowing.
+(35) No empty talk will they hear in that [paradise], nor any lie.
+(36) [All this will be] a reward from your Sustainer, a gift in accordance with [His Own] reckoning (37) [a reward from] the Sustainer of the heavens and the earth and all that is between them, the Most Gracious! [And] none shall have it in their power to raise their voices unto Him (38) on the Day when all [human] souls and all the angels will stand up in ranks: none will speak but he to whom the Most Gracious will have given leave; and [everyone] will say [only] what is right.
+(39) That will be the Day of Ultimate Truth: whoever wills, then, let him take the path that leads towards his Sustainer! (40) Verily, We have warned you of suffering near at hand - [suffering] on the Day when human shall [clearly] see what his hands have sent ahead, and when he who has denied the truth shall say, “Oh, would that I were mere dust...!”
+            </transliteration>
+            <translation>
+            </translation>
         </card>
     </set>
 
-    <set id="set4" name="Set 4: Surah Al-Kahf">
+    <set id="maghrib" name="Maghrib – Dusk Prayer">
         <card>
-            <notes>Protection from Fitnah</notes>
-            <arabic>الْحَمْدُ لِلَّهِ الَّذِي أَنزَلَ عَلَىٰ عَبْدِهِ الْكِتَابَ</arabic>
-            <transliteration>Alḥamdu lillāhil-laḏī anzala 'alā 'abdihil-kitāb</transliteration>
-            <translation>All praise is due to Allah, who has sent down upon His Servant the Book.</translation>
+            <notes>After the prayer finishes, open up your hands in</notes>
+            <arabic>ارْكَت
+السَ
+السَ
+الُمَتَبَ
+الُمَوِمْنَكَّ
+َالّٰلُهَّمَاْنَتَّ
+ِكرام ❁
+َياَذاالَْجَ
+اللَِوْاالَِْ
+            </arabic>
+            <transliteration>
+prayer, and say: Allahumma antas-salām, wa minkas-salām, tabārakta yā dhal jalāli wal ikrām.
+            </transliteration>
+            <translation>
+O God You are Peace (the Source of Peace and Safety), and from You is peace, Blessed are You, O the One full of majesty and generosity.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+َسِّيدَِناُمَحَّمدٍَصَ
+الًةُتْن۪جيَناِبَهامِْنَجمِ۪
+ْاالَْهَوالَِوْاالَٰفِ
+اتَوَتْق۪ضىَلَناِبَهآَجمَ۪
+اجِ
+السِّيَئِ
+الَْحَ
+اتَوُتطَِّهُرَناِبَهامِْنَجمِ۪
+يعَّ
+الدَرَجِ
+اتَوُتَبّلُِغَنا
+َوَتْرَفُعَناِبَهاعِْنَدكََاْعلَىَّ
+يعالَْخْيَرِ
+ِبَهاَاْقٰصىالَْغَايِ
+اتمِْنَجمِ۪
+فِىالَْحَياِةَوَبْعَدالَْمَمِ
+اتٰامَ۪
+ينَياُم۪جَ
+لربالْعالَم۪ين ❁
+الدَعَوِ
+اتَوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+Continue to pray saying: Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad, ṣalātan tunjīnā bihā min jamī‘il ahwāli wal āfāt, wa taqḍī lanā bihā jamī‘al ḥājāt, wa tuṭahhirunā bihā min jamī‘is- sayyi’āt, wa tarfa‘una bihā ‘indaka a‘lad-darajāt, wa tuballighunā bihā aqṣal ghāyāt, min jamī‘il khayrāti fil ḥayāti wa ba‘dal mamāt, āmīn yā mujībad-da‘awāt, wal ḥamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+O God, shower blessings on our master Muham- mad and on his family, such blessings by means of which You may relieve us of all anxieties and calamities; You may satisfy all our needs; You may clean us of all evils; You may raise us to the hig- hest positions in Your presence; and by means of which You may lead us to the utmost limit of our aspirations in whatever is best in this life and after death.
+Amen, O Answerer of Prayers.
+All praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite: Recite (9 times):</notes>
+            <arabic>ٰاَمَّناِبَاَّنُه
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتِبَيدِِهالَْخْيُرَوُهَو
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+لشىٍءَقد۪ير ❁
+َعلٰىُكَِّْ
+            </arabic>
+            <transliteration>
+āmanna bi-annahu I believe certainly that Lā ilāha illal-lahu, waḥdahū lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, biyadihil khayr, wa huwa ‘alā kulli shay’in qadīr.
+            </transliteration>
+            <translation>
+There is no deity except the One God, in whose divinity none has a share.
+To Him all things belong, and to Him all praise is due.
+He grants life and deals death.
+In His hand is all the good and He has the power to will anything.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite (1 time): At the end of the 10th time add:</notes>
+            <arabic>اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍء
+َيُمُ
+َقدٌ۪
+َوِالَْيِهالَْم۪صُير
+            </arabic>
+            <transliteration>
+Lā ilāha illal-lahu, waḥdahū lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, biyadihil khayr, wa huwa ‘alā kulli shay’in qadīr.
+            </transliteration>
+            <translation>
+There is no deity except the One God, in whose divinity none has a share.
+To Him all things belong, and to Him all praise is due.
+He grants life and deals death.
+He is the Living One who dies not; in His hand is all the good and He has the power to will anything.
+Wa ilayhil maṣīr And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>In offering the following prayer of seeking refuge in God, turn palms downward, and say 3, 5 or 7 times: Recite:</notes>
+            <arabic>النِ
+َالّٰلُهَّمَاِجْرَنامَِنَّ
+َالّٰلُهَّمَاِجْرَنامِْنُكِّلَنارٍ ❁ َالّٰلُهَّمَاِجْرَنامِْن
+الدْنَيِوَّيِة ❁ َالّٰلُهَّمَاِجْرَنامِْن
+الدينَِّيِةَوُّ
+ِفْتَنِةّ۪
+الزَمانِ ❁ َالّٰلُهَّمَاِجْرَنامِْنِفْتَنِة
+ِفْتَنِةٰاِخِرَّ
+السْفَيانِ ❁ َالّٰلُهَّمَاِجْرَنا
+يحَّ
+الَْم۪سِ
+الدَّجالَِوُّ
+اتَوالَْبلَِّيِ
+َتَواْلِبْدعَِّيِ
+الالِ
+الضَ
+مَِنَّ
+            </arabic>
+            <transliteration>
+Allahumma ajirnā minan-nār.
+            </transliteration>
+            <translation>
+O God protect us from the fire.
+Allahumma ajirnā min kulli-nār.
+Allahumma ajirnā min fitnatid-dīniyyati wad-dunyawiyyah.
+Allahumma ajirnā min fitnati ākhiriz-zamān.
+Allahumma ajirnā min fitnatil masīḥid-dajjāli was-sufyān.
+Allahumma ajirnā minaḍ-ḍalālāti wal bid‘iy-yāti wal baliyyāt.
+O God protect us from all fire.
+O God protect us from the trials of religious and worldly affairs.
+O God protect us from the trial and temptation of the end of time.
+O God, protect us from the trials of Masih al-Dajjal and Sufyan.4 O God, protect us from going astray, distorting religion, and the calamities.
+that are mentioned in various hadiths about the end of times.
+While the interpretation of such hadiths needs thoughtful reflection and can vary; the basic idea here is to seek refuge from all kinds of temptations and distortions of truth that can become popular and forceful in a given age.
+[Editors]
+            </translation>
+        </card>
+        <card>
+            <arabic>ارِة
+النْفِ
+َالّٰلُهَّمَاِجْرَنامِْنَشِّرَّ
+سْاالََّمَ
+ارِ
+َالّٰلُهَّمَاِجْرَنامِْنُشُرِ
+ورالُّنُفِ
+وسْاالََّمَ
+اباْلَقْبِر
+اْلفِْرَعْونَِّيِة ❁ َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+ابَيْوِماْلقِٰيَمِة ❁ َالّٰلُهَّم
+َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+ابَجَهَّنَم ❁ َالّٰلُهَّمَاِجْرَنامِْن
+َاِجْرَنامِْنَعذَِ
+ارَقْهِركَ
+ابَقْهِركَ ❁ َالّٰلُهَّمَاِجْرَنامِْنَنِ
+َعذَِ
+۪يرانِ
+❁ َالّٰلُهَّمَاِجْرَنامِْنَعذَِ
+اباْلَقْبِرَوالّنَ
+            </arabic>
+            <transliteration>
+Allahumma ajirnā min sharrin-nafsil ammārah.
+Allahumma ajirnā min shurūrin-nufūsil ammārātil fir‘awniyyah.
+Allahumma ajirnā min ‘adhābil qabr.
+Allahumma ajirnā min ‘adhābi yawmil qiyāmah.
+Allahumma ajirnā min ‘adhābi jahannam.
+Allahumma ajirnā min ‘adhābi qahrik.
+Allahumma ajirnā min nāri qahrik.
+Allahumma ajirnā min ‘adhābil qabri wan-nīrān.
+            </transliteration>
+            <translation>
+O God, protect us from the evil of the deluded ego.
+O God, protect us from the evils of the Pharaoh-like egos.
+O God, protect us from suffering in the grave.
+O God, protect us from suffering on the Resurrec- tion Day.
+O God, protect us from the suffering of hell.
+O God, protect us from the punishment of Your sway (overwhelming subduance).
+O God, protect us from the fire of Your sway.
+O God protect us from suffering in the grave and the fire.
+            </translation>
+        </card>
+        <card>
+            <arabic>السْمَعِةَوالُْعُجِب
+الرَيآِءَوُّ
+َالّٰلُهَّمَاِجْرَنامَِنِّ
+اوِزالُْملِْحدَ۪
+َواْلَفْخِرَالّٰلُهَّمَاِجْرَنامِْنَتَجُ
+ين ❁ َالّٰلُهَّم
+❁ َالّٰلُهَّمَاِجْرَنامِْنَشِّرالُْمَنافِقَ۪
+ين ❁ َالّٰلُهَّمَاِجْرَناَوَاِجْر
+َاِجْرَنامِْنِفْتَنِةاْلَفاسِقَ۪
+َوالَِدْيَناَوطَلََبَةَرَسآئِِلالُّنِ
+ين۪
+الصادِقَ۪
+ورَّ
+۪ين
+يمانَِوَاْحَبَابَناالُْمْؤِمنَ
+ِخْدَمِةاْلُقْرٰانَِوْاالَ۪
+النِ
+ينَوَاْقِرَبآَئَناَوَاْجَدَادَنامَِنَّ
+الُْمْخلِ۪صَ
+            </arabic>
+            <transliteration>
+Allahumma ajirnā minar-riyā’i was-sum‘ati wal ‘ujubi wal fakhr.
+Allahumma ajirnā min tajāwuzil mulḥidīn.
+Allahumma ajirnā min sharril munāfiqīn.
+Allahumma ajirnā min fitnatil fāsiqīn.
+Allahumma ajirnā wa ajir wālidaynā wa ṭalabata rasā’ilin-nūriṣ-ṣādiqīna fī khidmatil qur’āni wal īmāni wa aḥbābanal mu’minīnal mukhliṣīna wa aqribā’anā wa ajdādanā minan-nār.
+            </transliteration>
+            <translation>
+O God protect us from showing off, fame, arrogance and boasting.
+O God, protect us from the transgres- sion of the deniers of truth.
+O God, protect us from the evils of the hypocrites.
+O God, protect us from the harm of the iniquitous.
+O God, protect us from fire, and also protect our parents, the students of the Risale-i Nur, who are steadfast in the service of the Qur’an and faith, our ancestors, our believer friends, who devote themselves unto God alone, and our relatives and ancestors.
+            </translation>
+        </card>
+        <card>
+            <notes>Continue reciting with palms turned up:</notes>
+            <arabic>ار❁ َالّٰلُهَّم
+ِبَعْفِوكََياُم۪جُيرِبَفْضلَ
+ِكَياَغَّفُ
+َاْدِخْلَناالَْجَّنَةَمَعْاالَْبَرِار❁ َالّٰلُهَّمَاْدِخْلَنا
+الَْجَّنَةَمَعْاالَْبَرِار❁ َالّٰلُهَّمَاْدِخْلَناَوَاْدِخْل
+هللَعْنُه) َو
+ُاْسَتاَذَناَسعَ۪
+(رِضَياُ
+ورسِيَ
+يدالُّنْ
+َوالَِدْيَناَوطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+            </arabic>
+            <transliteration>
+Bi‘afwika yā mujīr, bifaḍlika yā ghaffār.
+Allahumma adkhilnal jannata ma‘al abrār.
+Allahumma adkhilnal jannata ma‘al abrār.
+Allahumma adkhilnā wa adkhil ustādhanā sa‘īdan-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa ṭalabati rasā’ilin-nūriṣ-ṣādiqīna
+            </transliteration>
+            <translation>
+We seek Your forgiveness, O You who grants refu- ge, we seek Your favor and blessing O Most Forgi- ving! O God, admit us into Paradise along with the truly virtuous.
+Admit us, and admit our teacher Said Nursi (may God be pleased with him), our parents, the students of the Risale-i Nur,
+            </translation>
+        </card>
+        <card>
+            <arabic>َواِْخَواَنَناَوَاَخَواِتَناَوَاْقِرَبآَئَناَوَاْجَدَادَنا
+فىِخْدَمِة
+ين۪
+۪ينالُْمْخلِ۪صَ
+َوَاْحَبَابَناالُْمٴوِْمنَ
+اعِة
+يمانَِواْلُقْرٰانَِالَْجَّنَةَمَعْاالَْبَرِارِبَشَفَ
+ْاالَ۪
+ارَوَاْصَحاِبِه
+ارَوٰاِلِهْاالَطَْهِ
+َنِبِّيَكالُْمْخَتِ
+ْاالَْخَيِ
+ارَوَسّلِْمَمَادَامالَّْيُلَوَّ
+ارٰامَ۪
+النَهُ
+لربالْعالَم۪ين ❁
+َوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+wa ikhwānanā wa akhawātinā wa aqribā’anā wa ajdādanā wa aḥbābanal mu’minīnal mukhliṣīna fī khidmatil īmāni wal qur’ān, aljannata ma‘al abrār, bishafā‘ati nabiyyikal mukhtār, wa ālihil aṭhār, wa aṣḥābihil akhyār, wa sallim mā dāmal laylu wan-nahār, āmīn wal hamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+all our brothers and sisters, our relatives, our an- cestors, and our believing friends, who are ste- adfast in the service of the Qur’an and faith, and who devote themselves unto God alone…admit us all into Paradise with the truly virtuous.
+Admit us, through the pleading of Your Chosen Messenger, his pure family, and his righteous companions.
+And, bless them forever.
+Amen.
+All praise is due to the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>هللَوالَْحْمُدِِ
+اناِ
+اهلل
+لَوَ
+الِالَٰهِاَّ
+ُسْبَحَ
+اهللَوُ
+الُ
+َاْكَبُرَوَلَحْولََوَلُقَّوَةاَِّلِباِ
+هللالَْعلِِّى
+الْع۪ظيم❁
+            </arabic>
+            <transliteration>
+Subḥān-allahi wal ḥamdu lillahi wa lā ilāha illal- lahu wal-lahu akbar, wa lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+            </transliteration>
+            <translation>
+Limitless in His glory is God.
+All praise is due to God alone, there is no deity except God, and God is greater than all.
+There is no power nor strength ex- cept with God, the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite āyat al-kursī (“verse of the throne”) from</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَٓ
+ومَلَتْأُخذُُه
+لِالَٰهاَِّلُهَۚوَالَْحُّياْلَقُّيُۚ
+َاُ
+السٰمَوِ
+اتَوَمافِي
+سَِنٌةَوَلَنْوٌم
+ضطَمْنَذااَّلذ۪يَيْشَفُععِْنَدُٓهاَِّلِباِْذنِه۪
+ْالَْرِ
+َيْعلَُمَماَبْيَنَاْيدِ۪يهْمَوَماَخْلَفُهْمَۚوَلُي۪حيطَُ
+ِبَشْيٍءمِْنعِلْمِه۪ٓاَِّلِبَماَشآَءَوسَِعُكْرسُِّيُه
+السٰمَوِ
+ضَوَلَيُؤُدُهِحْفظُُهَمۚاَوُهَو
+اتَوْالَْرَۚ
+الْعلِيالْع۪ظيم 255
+ََُُّ
+            </arabic>
+            <transliteration>
+the Qur’an, Sura al-Baqarah, 2:255.
+Bismil-lāhir-raḥmānir-raḥīm Allahu lā ilāha illā huwal ḥayyul qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahū mā fis- samāwāti wa mā fil arḍ, man dhal-ladhī yashfa‘u ‘indahū illā biidhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum wa lā yuḥīṭūna bishay’in- min ‘ilmihi illā bimā shā’, wasi‘a kursiyyuhus- samāwāti wal arḍ, wa lā ya‘ūduhū ḥifẓuhumā wa huwal ‘aliyyul ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God, there is no deity except Him; the Ever-Living, the Self-Subsistent Fount of all being.
+Neither slumber overtakes Him, nor sleep.
+His is all that is in the heavens and all that is on earth.
+Who is there that could intercede before Him, unless it be by His permission? He knows all that lies open before them and all that is hidden from them, whereas they can attain to nothing of His knowledge except that which He wills [them to attain].
+His eternal throne overspreads the heavens and the earth, and their upholding wearies Him not.
+And He alone is the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite 33 times each: Recite:</notes>
+            <arabic>اناِ
+هلل
+• ُسْبَحَ
+• َالَْحْمُدِِ
+هللَاْكَبُر
+• َاُ
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+َيُمُ
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍءَقدٌ۪
+صير ❁
+َوِالَْيِهالَْمُ۪
+            </arabic>
+            <transliteration>
+• Subḥān-allah
+            </transliteration>
+            <translation>
+God is exalted (from any fault, injustice or shortcoming) • Alḥamdu lillah All praise is due to God alone • Allahu akbar God is greater (than all) Lā ilāha illal-lahu waḥdahu lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, bi yadihil khayr, wa huwa ‘alā kulli shay’in qadīr, wa ilayhil maṣīr.
+There is no deity except the One God, in whose divinity none has a share.
+His is all dominion, and to Him all praise is due.
+He grants life and deals death, and He is the Living One who dies not.
+In His hand is all the good; He has the power to will anything.
+And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>And, recite (33 times):</notes>
+            <arabic>اعلَْمَاَّنُه
+َْف
+اهلل
+َّلِالَٰهِا
+ُال
+ُِمَحَّمٌدَرُسولُا
+اهللَتَعالٰىَعلَْيِه
+ُهللَصَّلى
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, offer your personal prayers.
+Then, say once, (as it is in the Qur’anic verse in Sura Muhammad, 47:19) Fa‘lam annahu Know that there is Lā ilāha illal-lah No deity except God.
+            </transliteration>
+            <translation>
+Say: Muḥammadun rasūlul-lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+Muhammad is God’s messenger -peace and bles- sings of God, the Exalted, be upon him.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+النِبِّىَيآَاُّيَها
+وملٰٓئِكََتُهُيَصُّلَ
+اَِّناَ
+ونَعلَىَّ
+هللَ
+يما
+اَّلذَ۪
+ينٰاَمُنواَصُّلواَعلَْيِهَوَسّلُِمواَتْسلً۪
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm İnnal-lāha wa malā’ikatahū yuṣallūna ‘alan- nabiy, yā ayyuhal ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God and His angels send blessings on the Prophet.
+O you who believe! Send your blessings onto him, and salute him with all respect.
+(Qur’an, Sura al- Aḥzāb, 33:56)
+            </translation>
+        </card>
+        <card>
+            <arabic>لََّبْيَك
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Then say: Labbayk! Yes, indeed! Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثِيًرا
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+۪يراَكثً
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrān kathīrā.
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots and lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>َصِّلَوَسّلِْمَياَرِّبَعلٰىَح۪بيِبَكُمَحَّمدٍ
+ينَوَعلٰىٰالِ
+يعْاَ
+الْنِبَيآِءَوالُْمْرَسلَ۪
+َوَعلٰىَجمِ۪
+ينَوالَْحْمُدِِ
+ينٰامَ۪
+ُكٍّلَوَصْحِبُكٍّلَاْجَمعَ۪
+َرِّبالَْعالَمَ۪
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+َياَرُسولَاِ
+هلل
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+يباِ
+هلل
+َياَح۪بَ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+ينَوْحِىاِ
+هلل
+َياَامَ۪
+            </arabic>
+            <transliteration>
+Then say: Ṣalli wa sallim yā rabbi ‘alā ḥabībika muḥammadin wa ‘alā jamī‘il anbiyāi wal mursalīn wa ‘alā āli kullin wa ṣaḥbi kullin ajma‘īn, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+My Sustainer, bestow blessings and peace on your beloved Muhammad and on all of the prophets and messengers, and on all of their families and companions.
+Amen.
+All praise is due to God alone,
+            </transliteration>
+            <translation>
+the Sustainer of all the worlds.
+Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā rasūl-allah.
+Endless blessings and endless peace be upon you, O Messenger of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā ḥabīb-allah.
+Endless blessings and endless peace be upon you, O beloved of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā amīna waḥyil-lah.
+Endless blessings and endless peace be upon you, O trustee of God’s revelation!
+            </translation>
+        </card>
+        <card>
+            <arabic>ارْكَعلٰىَسِّيدَِنا
+َالّٰلُهَّمَصِّلَوَسّلِْمَوَبِ
+ُمَحَّمدٍَوَعلٰىٰالِهَ۪وَاْصَحاِبهِ۪بَعَدِدَاْوَرِ
+ارَوَقطََرِ
+اتْاالَْمطَِ
+اجاْلِبَحِ
+ْاالَْشَجِ
+ارَوَاْمَوِ
+َوْاغفِْرَلَناَوْارَحْمَناَوالْطُْفِبَناَوِبُاْسَتاِذَنا
+هللَعْنُه) َوَوالَِدْيَنا
+(رِضَياُ
+ور۪سيَ
+َسع۪يدِالُّنْ
+ينَيآِالَٰهَناِبكُِّل
+َوِبطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+الٍةِمْنَهآَاْشَهُدَاْنَٓ
+اهللَوَاْشَهُد
+لِالَٰهِاَّ
+َصَ
+الُ
+َاَّنُمَحَّمًداَرُسولُاِ
+اهللَتَعالٰىَعلَْيِه
+هللَصَّلىُ
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, say: Allahumma ṣalli wa sallim wa bārik ‘alā sayyidinā muḥammadin wa ‘alā ālihi wa aṣḥābihī bi‘adadi awrāqil ashjār, wa amwājil biḥār, wa qaṭarātil amṭār.
+Waghfir lanā warḥamnā walṭuf bina wa bi ustādhinā sa‘īdin-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa bitạlabati rasā’ilin-nūriṣ ṣādıqīn yā ilāhanā bikulli ṣalātin minhā ashhadu an lā ilāha illal-lah, wa ashhadu anna muḥammadan rasūlul- lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+            </transliteration>
+            <translation>
+O God, bestow blessings and peace on our master Muhammad and on his family and companions, to the number of the leaves on the trees, the waves of the seas and the drops of rain.
+With each of these blessings, O God, forgive our sins, have mercy on us, and be graceful to us and our teacher Said Nursi (may God be pleased with him), our parents and the truthful students of the Risale-i Nur.
+I tes- tify that there is no deity except God.
+And, I testify that Muhammad, may the Exalted God’s peace and blessings be upon him, is His messenger.
+            </translation>
+        </card>
+        <card>
+            <notes>After the prayer finishes:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+يليآَاهلل ❁
+هلل
+يبَيآَاُ
+َياَق۪رُ
+َياَجمَُ۪
+يامج۪يبيآَاهلل ❁
+هلل
+يبَيآَاُ
+َياَح۪بُ
+ََُُ
+هلل
+هلل ❁ َياَعطُُ
+وفَيآَاُ
+َياَرُؤُفَيآَاُ
+هلل
+هلل ❁ َيالَ۪طُ
+َياَمْعُرُ
+يفَيآَاُ
+وفَيآَاُ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Yā Jamīlu yā Allah.
+Yā Qarību yā Allah.
+O Most Beautiful, O God.
+O Near One, O God.
+Yā Mujību yā Allah.
+Yā Ḥabību yā Allah.
+O Answerer of prayer, O God.
+O Beloved, O God.
+Yā Ra’ūfu yā Allah.
+Yā ‘Aṭūfu yā Allah.
+O Most Clement, O God.
+O Affectionate, O God.
+Yā Ma‘rūfu yā Allah.
+Yā Laṭīfu yā Allah.
+O Known, O God.
+O Subtle and Gracious One, O God.
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+هلل ❁ َياَحَّنُ
+انَيآَاُ
+يمَيآَاُ
+َياَع۪ظُ
+هلل
+هلل ❁ َياَدَّيُ
+َياَمَّنُ
+انَيآَاُ
+انَيآَاُ
+هلل
+هلل ❁ َياَاَمُ
+َياُسْبَحُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُبْرَهُ
+هلل ❁ َياُسلْطَُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُمْسَتَعُ
+هلل ❁ َياُمْحسُِنَيآَاُ
+انَيآَاُ
+            </arabic>
+            <transliteration>
+Yā ‘Aẓīmu yā Allah.
+Yā Ḥannānu yā Allah.
+O Tremendous, O God.
+O Most Kind, O God.
+Yā Mannānu yā Allah.
+Yā Dayyānu yā Allah.
+O Most Beneficent, O God.
+O Requiter (of deeds),
+            </transliteration>
+            <translation>
+O God.
+Yā Subḥānu yā Allah.
+Yā Amānu yā Allah.
+O Free of any fault, injustice or shortcoming, O God.
+O Source of security and peace, O God.
+Yā Burhānu yā Allah.
+Yā Sulṭānu yā Allah.
+O Proof, O God.
+O Sovereign, O God.
+Yā Musta‘ānu yā Allah.
+Yā Muḥsinu yā Allah.
+O One Sought for help, O God.
+O Beneficent, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>َياُمَتَعالَُيآَاهللُ ❁ َياَرْحٰمُنَيآَاهللُ
+حيميآَاهلل ❁ ياَكريميآَاهلل ❁
+ََُ۪
+َياَرَُ۪
+َياَم۪جُ
+يدَيآَاهللُ ❁ َياَفْرُدَيآَاهللُ
+وتريآَاهلل ❁ ياَاحديآَاهلل ❁
+َََُ
+َياَُِْ
+هلل
+ودَيآَاُ
+َياَصَمُدَيآَاهللُ ❁ َياَمْحُمُ
+ِقالْوعدِيآَاهلل ❁ ياعلِىيآَاهلل ❁
+َياَصادََََََُُُّْ
+            </arabic>
+            <transliteration>
+Yā Muta‘ālu yā Allah.
+Yā Raḥmānu yā Allah.
+O Exalted, O God.
+O Most Merciful, O God.
+Yā Raḥīmu yā Allah.
+Yā Karīmu yā Allah.
+O All-Compassionate, O God.
+O Most Generous,
+            </transliteration>
+            <translation>
+O God.
+Yā Majīdu yā Allah.
+Yā Fardu yā Allah.
+O Glorious, O God.
+O Unique, O God.
+Yā Witru yā Allah.
+Yā Aḥadu yā Allah.
+O Single, O God.
+O Only One, O God.
+Yā Ṣamadu yā Allah.
+Yā Maḥmūdu yā Allah.
+O You on whom everything depends, O God.
+O Praised, O God.
+Yā Ṣādiqal wa‘di yā Allah.
+Yā ‘Aliyyu yā Allah.
+O True to His promise, O God.
+O Highest, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+َياَغنُِّيَيآَاهللُ ❁ َياَش۪
+افىَيآَاُ
+ياَكافىيآَاهلل ❁ يامعافىيآَاهلل ❁
+َََُ۪
+اقىَيآَاهللُ ❁ َياَه۪
+َياَب۪
+ادىَيآَاهللُ
+ياَقادِريآَاهلل ❁ ياساتِريآَاهلل ❁
+َََُ
+ياَقهاريآَاهلل ❁
+هلل
+ارَيآَاُ
+َََُّ
+َياَجَّبُ
+غفاريآَاهلل ❁ يافتاحيآَاهلل ❁
+ََََُّ
+َياَََُّ
+            </arabic>
+            <transliteration>
+Yā Ghaniyyu yā Allah.
+Yā Shāfī yā Allah.
+O Possessor of Riches, O God.
+O Healer, O God.
+Yā Kāfī yā Allah.
+Yā Mu‘āfī yā Allah.
+O All-Sufficing, O God.
+O Bestower of well-being,
+            </transliteration>
+            <translation>
+O God.
+Yā Bāqī yā Allah.
+Yā Hādī yā Allah.
+O Eternal, O God.
+O Guide, O God.
+Yā Qādiru yā Allah.
+Yā Sātiru yā Allah.
+O Powerful, O God.
+O Concealer (of faults), O God.
+Yā Qahhāru yā Allah.
+Yā Jabbāru yā Allah.
+O Overwhelming Subduer, O God.
+O Omnipotent Compeller, O God.
+Yā Ghaffāru yā Allah.
+Yā Fattāḥu yā Allah.
+O Most Forgiving, O God.
+O Opener, O God
+            </translation>
+        </card>
+        <card>
+            <arabic>السَمَوِ
+اللِ
+ضَياَذاالَْجَ
+اتَوْالَْرِ
+َياَرَّبَّ
+ُكِبَحِّقٰهذِِهْالَْسَمآِء
+َوْالِْكَرِام ❁ َاْسَئلَ
+ُكّلَِهآَاْنُتَصّلَِيَعلٰيَسِّيدَِناُمَحَّمدٍَوَعلٰي
+ٰالُِمَحَّمدٍَوْارَحْمُمَحَّمًداَكَماَصَّلْيَتَو
+ارْكَتَوَرِحْمَتَوَتَرَّحْمَتَعلٰي
+َسَّلْمَتَوَبَ
+ينَرَّبَنآ
+يمفِيالَْعالَمَ۪
+يمَوَعلٰيٰالِاِْبَراهَ۪
+اِْبٰراهَ۪
+يدَم۪جٌ
+ِاَّنَكَحمٌ۪
+ينَوالَْحْمُدِِ
+الرِ
+ِبَرْحَمتَ
+احمَ۪
+ِكَيآَاْرَحَمَّ
+العالَمَ۪
+َرِّبَ
+            </arabic>
+            <transliteration>
+Open up hands for the following prayer: Ya Rabbassamawāti wa’l arḍi, ya dhal jalāli wa’l ikrām.
+As-a’luka bi-haqqi hadhihi al-asmāi kulliha an tuṣalliya ‘alā sayyidina Muḥammadin wa ‘alā āli Muḥammadin warḥam Muḥammadan kamā sallayta wa sallamta wa bārakta wa raḥimta wa tarraḥḥamta ‘alā Ibrāhīma wa ‘alā āli Ibrāhima fi’l ‘ālamīn.
+Rabbanā innaka ḥamīdun majīdun, biraḥmatika yā arḥamarrāḥimīn.
+Walḥamdulillahi rabb’il ‘ālamīn.
+Oh Sustainer of the heavens and the earth.
+O You full of majesty and generosity.
+I request from you for the sake of all these beautiful names- may You send blessings on our master Muhammad and his family, and bestow mercy onto Muhammad, as You have bestowed blessings, peace, and mercy on Ab- raham and the family of Abraham.
+O our Sustainer, You are the Eternally Praised and Glorious One.
+We ask your mercy, the Most Merciful of the merciful.
+            </transliteration>
+            <translation>
+All praise is due to the Sustainer of all the words.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the Qur’anic passage from the end of al-</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+ابالَْجَّنِۜة
+النِ
+ابَّ
+ارَوَاْصَحُ
+َلَيْسَت۪وٓيَاْصَحُ
+۝لَْوَاْنَزْلَنا
+ابالَْجَّنِةُهُماْلَفٓائُِزَ
+َاْصَحُ
+ٰهذَااْلُقْرٰاَنَعلٰىَجَبٍللََرَاْيَتُهَخاشًِعاُمَتَصِّدًعا
+مِْنَخْشَيِةاِ
+هللَۜوِتلَ
+ِلنِ
+ْكْالَْمَثالَُنْضِرُبَهالَّ
+لََعَّلُهْمَيَتَفكَُّرَ
+            </arabic>
+            <transliteration>
+Ḥashr, Q.
+59:20-24.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+(20) Not equal are those who are headed for the fire and those who are headed for paradise: those who are headed for paradise - it is they, they [alone] who shall triumph! (21) Had We [God] bestowed this Qur’an from on high upon a mountain, you would indeed see it humbling itself, breaking asunder for awe of God.
+And [all] such parables We propound unto human beings, so that they might [learn to] reflect.
+            </translation>
+        </card>
+        <card>
+            <arabic>ُهَواهللُاَّلذ۪يَٓ
+لِالَٰهاَِّلُهَۚوَعالُِمالَْغْيِب
+حيم 22
+هلل
+َوَّ
+۝ُهَواُ
+الرُ۪
+الرْحٰمُنَّ
+الشَهَادِۚةُهَوَّ
+اَّلذ۪يَٓ
+السَلُم
+لِالَٰهاَِّلُهَۚوَالَْملُ
+ِكاْلُقُّدُ
+وسَّ
+ارالُْمَتكَِّبُۜر
+الُْمْؤمُِنالُْمَهْيمُِنالَْع۪زُيزالَْجَّبُ
+اناِ
+هللَعَّماُيْشِرُكَ
+ُسْبَحَ
+۝ُهَواهللُ
+ارُئالُْمَصِّوُرلَُهْالَْسَمآُءالُْحْسٰنى
+الَْخالُِقالَْبِ
+السٰمَوِ
+ضَوُهَو
+اتَوْالَْرِۚ
+ُيَسِّبُحلَُهَمافِيَّ
+الْع۪زيزالْح۪كيم 24
+ََُُ
+            </arabic>
+            <transliteration>
+(22) God is the one except whom there is no deity: the one who knows all that is beyond the reach of created beings’ perception, as well as all that can be witnessed by a creature’s senses or mind: He is the Most Gracious, the Dispenser of Grace.
+(23) God is the one except whom there is no deity: the Sovereign Supreme, the Holy, the One with whom all salvation rests, the Giver of Faith, the One who determines what is true and false, the Almighty, the One who subdues wrong and resto- res right, the One to whom all greatness belongs! Utterly remote is God, in His limitless glory, from anything to which people may ascribe a share in His divinity! (24) He is God, the Creator, the Maker who shapes all forms and appearances! His [alone] are the attributes of perfection.
+All that is in the heavens and on earth extols His limitless glory: for He alone is Almighty, Truly Wise!
+            </transliteration>
+            <translation>
+            </translation>
         </card>
     </set>
 
-    <set id="set5" name="Set 5: Post-Prayer Dhikr">
+    <set id="isha" name="Isha – Night Prayer">
         <card>
-            <notes>Recite 3 times after Fard prayer</notes>
-            <arabic>أَسْتَغْفِرُ اللهَ</arabic>
-            <transliteration>Astaghfirullah</transliteration>
-            <translation>I seek the forgiveness of Allah.</translation>
+            <notes>After the prayer finishes, open up your hands in</notes>
+            <arabic>ارْكَت
+السَ
+السَ
+الُمَتَبَ
+الُمَوِمْنَكَّ
+َالّٰلُهَّمَاْنَتَّ
+ِكرام ❁
+َياَذاالَْجَ
+اللَِوْاالَِْ
+            </arabic>
+            <transliteration>
+prayer, and say: Allahumma antas-salām, wa minkas-salām, tabārakta yā dhal jalāli wal ikrām.
+            </transliteration>
+            <translation>
+O God You are Peace (the Source of Peace and Safety), and from You is peace, Blessed are You, O the One full of majesty and generosity.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+َسِّيدَِناُمَحَّمدٍَصَ
+الًةُتْن۪جيَناِبَهامِْنَجمِ۪
+ْاالَْهَوالَِوْاالَٰفِ
+اتَوَتْق۪ضىَلَناِبَهآَجمَ۪
+اجِ
+السِّيَئِ
+الَْحَ
+اتَوُتطَِّهُرَناِبَهامِْنَجمِ۪
+يعَّ
+الدَرَجِ
+اتَوُتَبّلُِغَنا
+َوَتْرَفُعَناِبَهاعِْنَدكََاْعلَىَّ
+يعالَْخْيَرِ
+ِبَهاَاْقٰصىالَْغَايِ
+اتمِْنَجمِ۪
+فِىالَْحَياِةَوَبْعَدالَْمَمِ
+اتٰامَ۪
+ينَياُم۪جَ
+لربالْعالَم۪ين ❁
+الدَعَوِ
+اتَوالَْحْمُدََِِِّ
+            </arabic>
+            <transliteration>
+Continue to pray saying: Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad, ṣalātan tunjīnā bihā min jamī‘il ahwāli wal āfāt, wa taqḍī lanā bihā jamī‘al ḥājāt, wa tuṭahhirunā bihā min jamī‘is- sayyi’āt, wa tarfa‘una bihā ‘indaka a‘lad-darajāt, wa tuballighunā bihā aqṣal ghāyāt, min jamī‘il khayrāti fil ḥayāti wa ba‘dal mamāt, āmīn yā mujībad-da‘awāt, wal ḥamdu lillahi rabbil ‘ālamīn.
+            </transliteration>
+            <translation>
+O God, shower blessings on our master Muham- mad and on his family, such blessings by means of which You may relieve us of all anxieties and calamities; You may satisfy all our needs; You may clean us of all evils; You may raise us to the hig- hest positions in Your presence; and by means of which You may lead us to the utmost limit of our aspirations in whatever is best in this life and after death.
+Amen, O Answerer of Prayers.
+All praise is due to God alone, the Sustainer of all the worlds.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>هللَوالَْحْمُدِِ
+اناِ
+اهلل
+لَوَ
+الِالَٰهِاَّ
+ُسْبَحَ
+اهللَوُ
+الُ
+َاْكَبُرَوَلَحْولََوَلُقَّوَةاَِّلِباِ
+هللالَْعلِِّى
+الْع۪ظيم❁
+            </arabic>
+            <transliteration>
+Subḥān-allahi wal ḥamdu lillahi wa lā ilāha illal- lahu wal-lahu akbar, wa lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+            </transliteration>
+            <translation>
+Limitless in His glory is God.
+All praise is due to God alone, there is no deity except God, and God is greater than all.
+There is no power nor strength ex- cept with God, the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite āyat al-kursī (“verse of the throne”) from</notes>
+            <arabic>ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+هللَٓ
+ومَلَتْأُخذُُه
+لِالَٰهاَِّلُهَۚوَالَْحُّياْلَقُّيُۚ
+َاُ
+السٰمَوِ
+اتَوَمافِي
+سَِنٌةَوَلَنْوٌم
+ضطَمْنَذااَّلذ۪يَيْشَفُععِْنَدُٓهاَِّلِباِْذنِه۪
+ْالَْرِ
+َيْعلَُمَماَبْيَنَاْيدِ۪يهْمَوَماَخْلَفُهْمَۚوَلُي۪حيطَُ
+ِبَشْيٍءمِْنعِلْمِه۪ٓاَِّلِبَماَشآَءَوسَِعُكْرسُِّيُه
+السٰمَوِ
+ضَوَلَيُؤُدُهِحْفظُُهَمۚاَوُهَو
+اتَوْالَْرَۚ
+الْعلِيالْع۪ظيم 255
+ََُُّ
+            </arabic>
+            <transliteration>
+the Qur’an, Sura al-Baqarah, 2:255.
+Bismil-lāhir-raḥmānir-raḥīm Allahu lā ilāha illā huwal ḥayyul qayyūm, lā ta’khudhuhū sinatun wa lā nawm, lahū mā fis- samāwāti wa mā fil arḍ, man dhal-ladhī yashfa‘u ‘indahū illā biidhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum wa lā yuḥīṭūna bishay’in- min ‘ilmihi illā bimā shā’, wasi‘a kursiyyuhus- samāwāti wal arḍ, wa lā ya‘ūduhū ḥifẓuhumā wa huwal ‘aliyyul ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God, there is no deity except Him; the Ever-Living, the Self-Subsistent Fount of all being.
+Neither slumber overtakes Him, nor sleep.
+His is all that is in the heavens and all that is on earth.
+Who is there that could intercede before Him, unless it be by His permission? He knows all that lies open before them and all that is hidden from them, whereas they can attain to nothing of His knowledge except that which He wills [them to attain].
+His eternal throne overspreads the heavens and the earth, and their upholding wearies Him not.
+And He alone is the Truly Exalted, the Tremendous.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite 33 times each: Recite:</notes>
+            <arabic>اناِ
+هلل
+• ُسْبَحَ
+• َالَْحْمُدِِ
+هللَاْكَبُر
+• َاُ
+اهللَوْحَدُهَٓ
+لِالَٰهِاَّ
+يكلَُه،لَُهالُْملُ
+لَش۪رَ
+الُ
+يتَوُهَوَحٌّىَ
+َولَُهالَْحْمُدُيْح۪يىَوُيمُ۪
+َيُمُ
+وتِبَيدِِهالَْخْيُرَوُهَوَعلٰىُكِّلَشْىٍءَقدٌ۪
+صير ❁
+َوِالَْيِهالَْمُ۪
+            </arabic>
+            <transliteration>
+• Subḥān-allah
+            </transliteration>
+            <translation>
+God is exalted (from any fault, injustice or shortcoming) • Alḥamdu lillah All praise is due to God alone • Allahu akbar God is greater (than all) Lā ilāha illal-lahu waḥdahu lā sharīka lah, lahul mulku wa lahul ḥamdu yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, bi yadihil khayr, wa huwa ‘alā kulli shay’in qadīr, wa ilayhil maṣīr.
+There is no deity except the One God, in whose divinity none has a share.
+His is all dominion, and to Him all praise is due.
+He grants life and deals death, and He is the Living One who dies not.
+In His hand is all the good; He has the power to will anything.
+And with Him is all journeys’ end.
+            </translation>
+        </card>
+        <card>
+            <notes>And, recite (33 times):</notes>
+            <arabic>اعلَْمَاَّنُه
+َْف
+اهلل
+َّلِالَٰهِا
+ُال
+ُِمَحَّمٌدَرُسولُا
+اهللَتَعالٰىَعلَْيِه
+ُهللَصَّلى
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, offer your personal prayers.
+Then, say once, (as it is in the Qur’anic verse in Sura Muhammad, 47:19) Fa‘lam annahu Know that there is Lā ilāha illal-lah No deity except God.
+            </transliteration>
+            <translation>
+Say: Muḥammadun rasūlul-lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+Muhammad is God’s messenger -peace and bles- sings of God, the Exalted, be upon him.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+النِبِّىَيآَاُّيَها
+وملٰٓئِكََتُهُيَصُّلَ
+ونَعلَىَّ
+اَِّناهللََ
+يما
+اَّلذَ۪
+ينٰاَمُنواَصُّلواَعلَْيِهَوَسّلُِمواَتْسلً۪
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm İnnal-lāha wa malā’ikatahū yuṣallūna ‘alan- nabiy, yā ayyuhal ladhīna āmanū ṣallū ‘alayhi wa sallimū taslīmā.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+God and His angels send blessings on the Prophet.
+O you who believe! Send your blessings onto him, and salute him with all respect.
+(Qur’an, Sura al- Aḥzāb, 33:56)
+            </translation>
+        </card>
+        <card>
+            <arabic>لََّبْيَك
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Then say: Labbayk! Yes, indeed! Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <arabic>َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثِيًرا
+َالّٰلُهَّمَصِّلَعلٰىَسِّيدَِناُمَحَّمدٍَوَعلٰىٰالِ
+ارْك
+َسِّيدَِناُمَحَّمدٍِبَعَدِدُكِّلَدآٍءَوَدَوآٍءَوَبِ
+۪يرا
+۪يراَكثً
+َوَسِلّْمَعلَْيِهَوَعلَْيِهْمَكثً
+            </arabic>
+            <transliteration>
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrā.
+            </transliteration>
+            <translation>
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots of blessings and peace.
+Allahumma ṣalli ‘alā sayyidinā muḥammadin wa ‘alā āli sayyidinā muḥammad bi‘adadi kulli dā’in wa dawā’in wa bārik wa sallim ‘alayhi wa ‘alayhim kathīrān kathīrā.
+O God, bestow blessings on our master Muhammad and on his family, to the number of all illnesses and all cures, and send him and all of them lots and lots of blessings and peace.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite:</notes>
+            <arabic>َصِّلَوَسّلِْمَياَرِّبَعلٰىَح۪بيِبَكُمَحَّمدٍ
+ينَوَعلٰىٰالِ
+يعْاَ
+الْنِبَيآِءَوالُْمْرَسلَ۪
+َوَعلٰىَجمِ۪
+ينَوالَْحْمُدِِ
+ينٰامَ۪
+ُكٍّلَوَصْحِبُكٍّلَاْجَمعَ۪
+َرِّبالَْعالَمَ۪
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+َياَرُسولَاِ
+هلل
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+يباِ
+هلل
+َياَح۪بَ
+ْفَالِ
+ْفَالِ
+الٍمَعلَْيَك
+ْفَسَ
+ْفَصَ
+الٍةَوَالُ
+َالُ
+ينَوْحِىاِ
+هلل
+َياَامَ۪
+            </arabic>
+            <transliteration>
+Then say: Ṣalli wa sallim yā rabbi ‘alā ḥabībika muḥammadin wa ‘alā jamī‘il anbiyāi wal mursalīn wa ‘alā āli kullin wa ṣaḥbi kullin ajma‘īn, āmīn wal ḥamdu lillāhi rabbil ‘ālamīn.
+My Sustainer, bestow blessings and peace on your beloved Muhammad and on all of the prophets and messengers, and on all of their families and companions.
+Amen.
+All praise is due to God alone,
+            </transliteration>
+            <translation>
+the Sustainer of all the worlds.
+Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā rasūl-allah.
+Endless blessings and endless peace be upon you, O Messenger of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā ḥabīb-allah.
+Endless blessings and endless peace be upon you, O beloved of God! Alfu alfi ṣalātin wa alfu alfi salāmin ‘alayka yā amīna waḥyil-lah.
+Endless blessings and endless peace be upon you, O trustee of God’s revelation!
+            </translation>
+        </card>
+        <card>
+            <arabic>ارْكَعلٰىَسِّيدَِنا
+َالّٰلُهَّمَصِّلَوَسّلِْمَوَبِ
+ُمَحَّمدٍَوَعلٰىٰالِهَ۪وَاْصَحاِبهِ۪بَعَدِدَاْوَرِ
+ارَوَقطََرِ
+اتْاالَْمطَِ
+اجاْلِبَحِ
+ْاالَْشَجِ
+ارَوَاْمَوِ
+َوْاغفِْرَلَناَوْارَحْمَناَوالْطُْفِبَناَوِبُاْسَتاِذَنا
+(رِضَياهللَُعْنُه) َوَوالَِدْيَنا
+ور۪سيَ
+َسع۪يدِالُّنْ
+ينَيآِالَٰهَناِبكُِّل
+َوِبطَلََبِةَرَسآئِِلالُّنِ
+الصادِقَ۪
+ورَّ
+الٍةِمْنَهآَاْشَهُدَاْنَٓ
+اهللَوَاْشَهُد
+لِالَٰهِاَّ
+َصَ
+الُ
+َاَّنُمَحَّمًداَرُسولُاِ
+اهللَتَعالٰىَعلَْيِه
+هللَصَّلىُ
+َوَسَّلَم
+            </arabic>
+            <transliteration>
+And, say: Allahumma ṣalli wa sallim wa bārik ‘alā sayyidinā muḥammadin wa ‘alā ālihi wa aṣḥābihī bi‘adadi awrāqil ashjār, wa amwājil biḥār, wa qaṭarātil amṭār.
+Waghfir lanā warḥamnā walṭuf bina wa bi ustādhinā sa‘īdin-nursī (raḍiyal-lahu ‘anh) wa wālidaynā wa bitạlabati rasā’ilin-nūriṣ ṣādıqīn yā ilāhanā bikulli ṣalātin minhā ashhadu an lā ilāha illal-lah, wa ashhadu anna muḥammadan rasūlul- lah, ṣallal-lahu ta‘ālā ‘alayhi wa sallam.
+            </transliteration>
+            <translation>
+O God, bestow blessings and peace on our master Muhammad and on his family and companions, to the number of the leaves on the trees, the waves of the seas and the drops of rain.
+With each of these blessings, O God, forgive our sins, have mercy on us, and be graceful to us and our teacher Said Nursi (may God be pleased with him), our parents and the truthful students of the Risale-i Nur.
+I tes- tify that there is no deity except God.
+And, I testify that Muhammad, may the Exalted God’s peace and blessings be upon him, is His messenger.
+            </translation>
+        </card>
+        <card>
+            <notes>After the prayer finishes:</notes>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+يليآَاهلل ❁
+هلل
+يبَيآَاُ
+َياَق۪رُ
+َياَجمَُ۪
+يامج۪يبيآَاهلل ❁
+هلل
+يبَيآَاُ
+َياَح۪بُ
+ََُُ
+هلل
+هلل ❁ َياَعطُُ
+وفَيآَاُ
+َياَرُؤُفَيآَاُ
+هلل
+هلل ❁ َيالَ۪طُ
+َياَمْعُرُ
+يفَيآَاُ
+وفَيآَاُ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Yā Jamīlu yā Allah.
+Yā Qarību yā Allah.
+O Most Beautiful, O God.
+O Near One, O God.
+Yā Mujību yā Allah.
+Yā Ḥabību yā Allah.
+O Answerer of prayer, O God.
+O Beloved, O God.
+Yā Ra’ūfu yā Allah.
+Yā ‘Aṭūfu yā Allah.
+O Most Clement, O God.
+O Affectionate, O God.
+Yā Ma‘rūfu yā Allah.
+Yā Laṭīfu yā Allah.
+O Known, O God.
+O Subtle and Gracious One, O God.
+            </transliteration>
+            <translation>
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+هلل ❁ َياَحَّنُ
+انَيآَاُ
+يمَيآَاُ
+َياَع۪ظُ
+هلل
+هلل ❁ َياَدَّيُ
+َياَمَّنُ
+انَيآَاُ
+انَيآَاُ
+هلل
+هلل ❁ َياَاَمُ
+َياُسْبَحُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُبْرَهُ
+هلل ❁ َياُسلْطَُ
+انَيآَاُ
+انَيآَاُ
+هلل
+َياُمْسَتَعُ
+هلل ❁ َياُمْحسُِنَيآَاُ
+انَيآَاُ
+            </arabic>
+            <transliteration>
+Yā ‘Aẓīmu yā Allah.
+Yā Ḥannānu yā Allah.
+O Tremendous, O God.
+O Most Kind, O God.
+Yā Mannānu yā Allah.
+Yā Dayyānu yā Allah.
+O Most Beneficent, O God.
+O Requiter (of deeds),
+            </transliteration>
+            <translation>
+O God.
+Yā Subḥānu yā Allah.
+Yā Amānu yā Allah.
+O Free of any fault, injustice or shortcoming, O God.
+O Source of security and peace, O God.
+Yā Burhānu yā Allah.
+Yā Sulṭānu yā Allah.
+O Proof, O God.
+O Sovereign, O God.
+Yā Musta‘ānu yā Allah.
+Yā Muḥsinu yā Allah.
+O One Sought for help, O God.
+O Beneficent, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>َياُمَتَعالَُيآَاهللُ ❁ َياَرْحٰمُنَيآَاهللُ
+حيميآَاهلل ❁ ياَكريميآَاهلل ❁
+ََُ۪
+َياَرَُ۪
+َياَم۪جُ
+يدَيآَاهللُ ❁ َياَفْرُدَيآَاهللُ
+وتريآَاهلل ❁ ياَاحديآَاهلل ❁
+َََُ
+َياَُِْ
+هلل
+ودَيآَاُ
+َياَصَمُدَيآَاهللُ ❁ َياَمْحُمُ
+ِقالْوعدِيآَاهلل ❁ ياعلِىيآَاهلل ❁
+َياَصادََََََُُُّْ
+            </arabic>
+            <transliteration>
+Yā Muta‘ālu yā Allah.
+Yā Raḥmānu yā Allah.
+O Exalted, O God.
+O Most Merciful, O God.
+Yā Raḥīmu yā Allah.
+Yā Karīmu yā Allah.
+O All-Compassionate, O God.
+O Most Generous,
+            </transliteration>
+            <translation>
+O God.
+Yā Majīdu yā Allah.
+Yā Fardu yā Allah.
+O Glorious, O God.
+O Unique, O God.
+Yā Witru yā Allah.
+Yā Aḥadu yā Allah.
+O Single, O God.
+O Only One, O God.
+Yā Ṣamadu yā Allah.
+Yā Maḥmūdu yā Allah.
+O You on whom everything depends, O God.
+O Praised, O God.
+Yā Ṣādiqal wa‘di yā Allah.
+Yā ‘Aliyyu yā Allah.
+O True to His promise, O God.
+O Highest, O God.
+            </translation>
+        </card>
+        <card>
+            <arabic>هلل
+َياَغنُِّيَيآَاهللُ ❁ َياَش۪
+افىَيآَاُ
+ياَكافىيآَاهلل ❁ يامعافىيآَاهلل ❁
+َََُ۪
+اقىَيآَاهللُ ❁ َياَه۪
+َياَب۪
+ادىَيآَاهللُ
+ياَقادِريآَاهلل ❁ ياساتِريآَاهلل ❁
+َََُ
+ياَقهاريآَاهلل ❁
+هلل
+ارَيآَاُ
+َََُّ
+َياَجَّبُ
+غفاريآَاهلل ❁ يافتاحيآَاهلل ❁
+ََََُّ
+َياَََُّ
+            </arabic>
+            <transliteration>
+Yā Ghaniyyu yā Allah.
+Yā Shāfī yā Allah.
+O Possessor of Riches, O God.
+O Healer, O God.
+Yā Kāfī yā Allah.
+Yā Mu‘āfī yā Allah.
+O All-Sufficing, O God.
+O Bestower of well-being,
+            </transliteration>
+            <translation>
+O God.
+Yā Bāqī yā Allah.
+Yā Hādī yā Allah.
+O Eternal, O God.
+O Guide, O God.
+Yā Qādiru yā Allah.
+Yā Sātiru yā Allah.
+O Powerful, O God.
+O Concealer (of faults), O God.
+Yā Qahhāru yā Allah.
+Yā Jabbāru yā Allah.
+O Overwhelming Subduer, O God.
+O Omnipotent Compeller, O God.
+Yā Ghaffāru yā Allah.
+Yā Fattāḥu yā Allah.
+O Most Forgiving, O God.
+O Opener, O God
+            </translation>
+        </card>
+        <card>
+            <arabic>السَمَوِ
+اللِ
+ضَياَذاالَْجَ
+اتَوْالَْرِ
+َياَرَّبَّ
+ُكِبَحِّقٰهذِِهْالَْسَمآِء
+َوْالِْكَرِام ❁ َاْسَئلَ
+ُكّلَِهآَاْنُتَصّلَِيَعلٰيَسِّيدَِناُمَحَّمدٍَوَعلٰي
+ٰالُِمَحَّمدٍَوْارَحْمُمَحَّمًداَكَماَصَّلْيَتَو
+ارْكَتَوَرِحْمَتَوَتَرَّحْمَتَعلٰي
+َسَّلْمَتَوَبَ
+ينَرَّبَنآ
+يمفِيالَْعالَمَ۪
+يمَوَعلٰيٰالِاِْبَراهَ۪
+اِْبٰراهَ۪
+يدَم۪جٌ
+ِاَّنَكَحمٌ۪
+ينَوالَْحْمُدِِ
+الرِ
+ِبَرْحَمتَ
+احمَ۪
+ِكَيآَاْرَحَمَّ
+العالَمَ۪
+َرِّبَ
+            </arabic>
+            <transliteration>
+Open up hands for the following prayer: Ya Rabbassamawāti wa’l arḍi, ya dhal jalāli wa’l ikrām.
+As-a’luka bi-haqqi hadhihi al-asmāi kulliha an tuṣalliya ‘alā sayyidina Muḥammadin wa ‘alā āli Muḥammadin warḥam Muḥammadan kamā sallayta wa sallamta wa bārakta wa raḥimta wa tarraḥḥamta ‘alā Ibrāhīma wa ‘alā āli Ibrāhima fi’l ‘ālamīn.
+Rabbanā innaka ḥamīdun majīdun, biraḥmatika yā arḥamarrāḥimīn.
+Walḥamdulillahi rabb’il ‘ālamīn.
+Oh Sustainer of the heavens and the earth.
+O You full of majesty and generosity.
+I request from you for the sake of all these beautiful names- may You send blessings on our master Muhammad and his family, and bestow mercy onto Muhammad, as You have bestowed blessings, peace, and mercy on Ab- raham and the family of Abraham.
+O our Sustainer, You are the Eternally Praised and Glorious One.
+We ask your mercy, the Most Merciful of the merciful.
+            </transliteration>
+            <translation>
+All praise is due to the Sustainer of all the words.
+            </translation>
+        </card>
+        <card>
+            <arabic>ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+الرُسولُِبَمآُاْنِزلَِالَْيِهمِْنَرِّبه۪
+ٰاَمَنَّ
+ونطُكلٌّٰاَمَنِباِ
+هللَوَملٰٓئِكَتِهَ۪وُكُتِبه۪
+َوالُْمْؤِمُنَ
+َوُرُسلِه۪طَلُنَفِّرُقَبْيَنَاَحدٍمِْنُرُسلِه۪قفَوَقالُوا
+َسمِْعَناَوَاطَْعَناُغْفَراَنَكَرَّبَناَوِالَْيَكالَْم۪صُير
+اهللَنْفًسااَِّلُوْسَعَهاطلََهاَما
+۝َلُيكَّلُ
+ِفُ
+اخذَْنآ
+َكَسَبْتَوَعلَْيَهاَماْاكَتَسَبْتطَرَّبَناَلُتَؤِ
+اِْنَن۪سيَنآَاْوَاْخطَْأَنۚاَرَّبَناَوَلَتْحمِْلَعلَْيَنآ
+ينمِْنَقْبِلَنۚاَرَّبَنا
+اِْصًراَكَماَحَمْلَتُهَعلَىاَّلذَ۪
+فَعَّنا
+َوَلُتَحِّمْلَناَماَلطَاَقَةَلَناِبهَ۪ۚوْاعُ
+َوْاغفِْرَلَناقفَوْارَحْمَناقفَاْنَتَمْولٰيَناَفاْنُصْرَنا
+علَىاْلَقومالْكَافِ۪رين 286
+            </arabic>
+            <transliteration>
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, Most Com- passionate.
+(285) The Messenger, and the believers with him, believe in what has been bestowed upon him from on high by his Sustainer: they all believe in God, and His angels, and His revelations, and His mes- sengers, making no distinction between any of His messengers; and they say: We have heard, and we pay heed.
+Grant us Your forgiveness, O our Susta- iner, for with You is all journeys’ end! (286) God does not burden any human being with more than he is well able to bear: in his favor shall be whatever good he does, and against him wha- tever evil he does.
+O our Sustainer! Take us not to task if we forget or unwittingly do wrong! “O our Sustainer! Lay not upon us a burden such as You did lay upon those who lived before us! O our Sustainer! Make us not bear burdens which we have no strength to bear!” And efface our sins, and grant us forgiveness, and bestow Your mercy upon us! You are our Lord Supreme: help us, then, against the ungrateful, people who deny the truth!5 “being ungrateful.”
+            </translation>
         </card>
     </set>
+
+    <set id="evening" name="Evening Remembrance">
+        <card>
+            <notes>Recite the following Qur’anic verse: Then say 33 times:</notes>
+            <arabic>اذكاراليل
+ِِبْسِما
+ِالرِح
+َّالرْحٰمِن
+َّهلل
+َِوَذاالُّنونِاِْذَذَهَبُمَغ
+اضًباَفظََّنَاْنلَْنَنْقدَِر
+َُّعلَْيِهَفَنٰادىفِى
+ِالظلَُم
+...اتَان
+ِىُكْنُتمَِن
+َّلِالَٰهِا
+ٓالَاْنَتُسْبَحاَنَكِاّن
+❁ الظَّالِم۪ين
+            </arabic>
+            <transliteration>
+Evenin g Remembrance Bismil-lāhir-raḥmānir-raḥīm Wa dhan-nūni idh dhahaba mughāḍiban faẓanna al-lan naqdira ‘alayhi fanādā fiẓ-ẓulumāti an…
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+“And [remember] him (Jonah) of the great fish when he went off angrily, thinking that We had no power over him! But then he cried out in the deep darkness…”(Qur’an, Sura al-Anbiyā, 21:87) Lā ilāha illā anta subḥānaka innī kuntu minaẓ- ẓālimīn.
+There is no god except You! Limitless are You in Your glory! Verily, I was among those who trans- gressed (against themselves)! (Qur’an, Sura al- Anbiyā, 21:87)
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse: Then say 33 times:</notes>
+            <arabic>اذكارالليل
+ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+الضُّرَوَاْنَت
+وباِْذَنٰادىَرَّبُهَاّن۪ىَمَّسنَِىُّ
+َوَاُّيَ
+احمِين ❁
+الرَِ
+َاْرَحُمَّ
+الضُّرَوَاْنَتَاْرَحُم
+ىَاّن۪ىَمَّسنِىُّ
+َرِّبٓ
+احم۪ينج ❁
+الرَِ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Wa ayyūba idh nādā rabbahū annī massaniya-ḍḍurru wa anta arḥamur-rāḥimīn.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+And [remember] Job, when he cried out to his Sus- tainer, “Affliction has befallen me: and You are the most merciful of the merciful!” (Qur’an, Sura al-Anbiya, 21:83) Rabbī annī massaniya-ḍḍurru wa anta arḥamur- rāḥimīn.
+O my Sustainer, affliction has befallen me and You are the Most Merciful of the merciful.
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse: Then say 33 times:</notes>
+            <arabic>اذكارالليل
+ِبْسِماِ
+الرحِيِم
+الرْحٰمِنَّ
+هللَّ
+َفاِْنَتَولَّْواَفُقْل
+اهللَٓ
+ْتَوُهَو
+لِالَٰهِاَّ
+الُهَوَعلَْيِهَتَوَّكلُ
+َحْسِبَىُ
+ربالْعرشالْع۪ظيم ❁
+َََُِِّْ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Fain tawallaw faqul…
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+“But if they turn away, say…” (Qur’an, Sura at- Tawba, 9:129) Hasbiyal-lāhu lā ilāha illā hū, ‘alayhi tawakkaltu wa huwa rabbul ‘arshil aẓīm “…God is sufficient for me! There is no deity except Him.
+In Him I have placed my trust, for He is the Sustainer, in awesome almightiness enthroned.” (Qur’an, Sura at-Tawba, 9:129)
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse: Then say 33 times:</notes>
+            <arabic>اذكارالليل
+ِبْسِماِ
+الرحِيِم
+الرْحٰمِنَّ
+هللَّ
+اسَقْدَجَمُعوا
+اساَِّنَّ
+ينَقالَلَُهُمَّ
+َاَّلذَ۪
+النَ
+النُ
+۪يماًناقَوَقالُوا
+لَكُْمَفْ
+اخَشْوُهْمَفَزَادُهْماَ
+اهللَونِْعَمالَْوك۪يُل
+َحْسُبَناُ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Alladhīna qāla lahumun-nāsu innan-nāsa qad jama‘ū lakum fakhshawhum fazādahum īmānaw- wa qālū
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+“Those who have been warned by other people, “Behold, a host has gathered against you; so be- ware of them!” - whereupon this only increased their faith, so that they answered…” (Qur’an, Sura Āl Imrān, 3:173) Ḥasbunal-lāhu wa ni‘mal wakīl.
+“God is sufficient for us and He is the best Trustee.” (Qur’an, Sura Āl Imrān, 3:173)
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verse: Then say 33 times:</notes>
+            <arabic>اذكارالليل
+ِبْسِماِ
+الرِحِ
+الرْحٰمِنَّ
+هللَّ
+َفاْنَقلَُبواِبنِْعَمٍةمَِناِ
+هللَوَفْضٍللَْمَيْمَسْسُهْم
+اناِ
+اهللُذوَفْضٍل
+وءالَواَّتَبُعواِرْضَوَ
+هللَوُ
+ُسٌ
+َعظ۪يٍم
+الِباِ
+هللالَْعلِِّىالَْعظ۪يِم
+الَحْولََوَ
+الُقَّوَةِاَّ
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Fanqalabū bini‘matin-minal-lahi wa faḍlin lam yamsashum sūuw-wat-taba‘ū riḍwānal-lah, wal- lāhu dhū faḍlin ‘aẓīm.
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+“And they returned with God’s blessings and bo- unty, without having been touched by evil: for they had been striving after God’s goodly acceptance - and God is limitless in His great grace.
+(Qur’an, Sura Āl Imrān, 3:174) Lā ḥawla wa lā quwwata illā billāhil ‘aliyyil ‘aẓīm.
+There is no power or strength except through God the Highest, the Greatest.
+(Qur’an, Sura Āl Imrān, 3:174)
+            </translation>
+        </card>
+        <card>
+            <notes>Recite the following Qur’anic verses:</notes>
+            <arabic>اذكارالليل
+ِبْسِماِ
+الر۪حِ
+الرْحٰمِنَّ
+هللَّ
+سَذآِئَقُةالَْمْوِتطَوِاَّنَماُتَوَّفْوَن
+ُكلَُّنْفٍ
+ورُكْمَيْوَماْلقِٰيَمِةطَفَمْنُزْحِزَحَعِن
+ُاُجَ
+ازطَوَماالَْحٰيوُة
+النِ
+ارَوُاْدِخَلالَْجَّنَةَفَقْدَفَ
+ِكِاَّ
+ور❁ ُكلَُّشْىٍءَهالٌ
+اعالُْغُرِ
+الدْنَيآِاالََّمَتُ
+ون ❁ ُكلَُّمْن
+َوْجَهُهطلَُهالُْحكُْمَوِالَْيِهُتْرَجُعَ
+اللِ
+َعلَْيَهاَفانٍ ❁ َوَيْبٰقىَوْجُهَرِّبَكُذوالَْجَ
+َوْاالِْكَرام
+            </arabic>
+            <transliteration>
+Bismil-lāhir-raḥmānir-raḥīm Kullu nafsin dhā’iqatul mawt, wa innamā tuwaffawna ujūrakum yawmal qiyāmah, faman zuḥziḥa ‘anin-nāri wa udkhilal jannata faqad fāz, wa mal ḥayātud-dunyā illā mata‘ul ghurūr * Kullu shay’in hālikun illā wajhah, lahul ḥukmu wa ilayhi turja‘ūn * Kullu man ‘alayhā fān *.
+Wa yabqā wajhu rabbika dhul jalāli wal ikrām*
+            </transliteration>
+            <translation>
+In the name of God, the Most Merciful, the Most Compassionate.
+“Every human being is bound to taste death: and on the Day of Resurrection will you be requited in full [for whatever you have done] - whereupon he that shall be drawn away from the fire and brought into paradise will indeed have gained a triumph: for the life of this world is nothing but an enjoyment of self-delusion.” (Qur’an, Sura Āl Imran, 3:185) “Everything is bound to perish, save His coun- tenance.
+With Him rests all judgment; and unto Him shall you all be brought back.”(Qur’an, Sura al-Qaṣaṣ, 28:88) “All that lives on earth or in the heavens is bound to pass away: but forever will abide your Sustainer’s countenance, full of majesty and glory.” (Qur’an, Sura ar-Raḥmān, 55:26-27)
+            </translation>
+        </card>
+    </set>
+
 </recitations>

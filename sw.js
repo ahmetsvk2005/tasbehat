@@ -1,9 +1,11 @@
-const CACHE_NAME = 'recitation-cache-v2.2'; // Incremented version because cache layout changed
+const CACHE_NAME = 'recitation-cache-v3';
 const ASSETS = [
   'index.html',
   'manifest.json',
   'icon.png',
-  'data/recitations.xml', // <-- Added to cache layout for offline security
+  'css/style.css',        // Tracked and cached for offline use
+  'js/app.js',            // Tracked and cached for offline use
+  'data/recitations.xml',
   'https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4',
   'https://fonts.googleapis.com/css2?family=Amiri&family=Inter:wght@400;600&display=swap'
 ];
